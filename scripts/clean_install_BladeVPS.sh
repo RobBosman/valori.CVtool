@@ -21,11 +21,12 @@ apt-get -y install fail2ban
 apt-get -y install ufw
 ufw default deny incoming
 ufw default allow outgoing
-ufw allow from 82.174.0.214 to any port 22 # Rob Leusden
-ufw allow from 82.174.0.214 to any port 27017 # Rob Leusden
-ufw allow from 157.97.115.136/29 to any port 22 # Cerios/Valori kantoor Utrecht
+ufw allow ssh
 ufw allow 443/tcp
 ufw allow 80/tcp
+ufw allow from 82.174.0.214 to any port 22 # Rob Bosman Leusden
+ufw allow from 82.174.0.214 to any port 27017 # Rob Bosman Leusden
+ufw allow from 157.97.115.136/29 to any port 27017 # Cerios kantoor Utrecht
 ufw enable
 
 # Install haveged to provide entropy for secure random number generation.
@@ -36,17 +37,17 @@ systemctl enable --now haveged
 # Install Docker.
 apt-get -y install docker.io
 systemctl enable --now docker
-usermod -aG docker rbosman
+# usermod -aG docker rbosman
 
 # Install docker-compose.
-curl -L "https://github.com/docker/compose/releases/download/v5.1.2/docker-compose-$(uname -s)-$(uname -m)" \
+curl -L "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-$(uname -s)-$(uname -m)" \
   -o /usr/local/bin/docker-compose
 chmod +x /usr/local/bin/docker-compose
 
 # Copy script files to /root/.
 cp ~bosmanr/docker-compose.yml .
 cp ~bosmanr/scripts/cvtool_*.sh .
-cp ~bosmanr/scripts/update_*.sh .
+chmod +x *.sh
 
 # Prepare secret config file.
 mkdir -p /secret
@@ -60,13 +61,11 @@ docker login -u bransom
 # NOTE: remove pwd from /root/.docker/config.json
 
 ########################################################################################################################
-# Add crontab rules, see file ~bosmanr/scripts/crontab.example.
+# Add crontab rules, see file crontab.example.
 crontab -e
 ########################################################################################################################
 
 # Install MongoDB and CVtool and run letsencrypt to obtain SSL certs. (Restart CVtool server to load a new certificate.)
-docker pull bransom/cvtool-backend
-docker pull bransom/cvtool-frontend
 docker-compose -f docker-compose.yaml --env-file=/secret/.env up -d
 docker container prune -f
 docker image prune -f
@@ -77,6 +76,7 @@ docker system prune -f
 # ./cvtool_restore_mongodb.sh
 
 # Initialize MongoDB.
+cp ~bosmanr/scripts/mongodb_indexes*.js .
 ./cvtool_initialize_mongodb.sh
 ./cvtool_initialize_mongodb_A.sh
 ./cvtool_initialize_mongodb_B.sh
