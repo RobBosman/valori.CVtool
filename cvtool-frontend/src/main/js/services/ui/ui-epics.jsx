@@ -91,6 +91,17 @@ export const uiEpics = [
     rx.ignoreElements()
   ),
 
+  // Apply the selected docxTemplate and store it in localStorage.
+  (action$) => action$.pipe(
+    ofType(uiActions.setDocxTemplate.type),
+    rx.map(action => action.payload),
+    rx.map(docxTemplate => {
+      uiServices.loadThemeByName(docxTemplate);
+      globalThis.localStorage.setItem("docxTemplate", docxTemplate);
+    }),
+    rx.ignoreElements()
+  ),
+
   // Read the preferred theme from a cookie. This is done only once, when the app starts.
   // NOTE - this epic must be added last, otherwise the returned actions may not be noticed by other epics.
   (_, state$) => state$.pipe(
@@ -99,7 +110,8 @@ export const uiEpics = [
       const userPrefs = uiServices.initializeUI();
       return of(
         uiActions.setLocale(userPrefs.locale),
-        uiActions.setTheme(userPrefs.theme)
+        uiActions.setTheme(userPrefs.theme),
+        uiActions.setDocxTemplate(userPrefs.docxTemplate)
       );
     })
   )

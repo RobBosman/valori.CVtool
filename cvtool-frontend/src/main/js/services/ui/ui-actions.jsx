@@ -4,6 +4,7 @@ import {reducerRegistry} from "../../redux/reducerRegistry";
 export const setLocationHash = createAction("SET_LOCATION_HASH");
 export const setLocale = createAction("SET_LOCALE");
 export const setTheme = createAction("SET_THEME");
+export const setDocxTemplate = createAction("SET_DOCX_TEMPLATE");
 export const setSelectedId = createAction("SET_SELECTED_ID",
   (entityName, selectedId) => ({payload: {entityName, selectedId}}));
 export const resetSelectedIds = createAction("RESET_SELECTED_IDS");
@@ -35,6 +36,13 @@ reducerRegistry.register(
         userPrefs: {
           ...state.userPrefs,
           theme: action.payload
+        }
+      }))
+      .addCase(setDocxTemplate, (state, action) => ({
+        ...state,
+        userPrefs: {
+          ...state.userPrefs,
+          docxTemplate: action.payload
         }
       }))
       .addCase(setSelectedId, (state, action) => ({

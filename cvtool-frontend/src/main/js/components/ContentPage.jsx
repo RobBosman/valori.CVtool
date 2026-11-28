@@ -35,14 +35,14 @@ const ContentPage = prps => {
       accountEntity: state.safe.content.account,
       characteristicsEntity: state.safe.content.characteristics,
       selectedAccountId: state.ui.selectedId.account,
-      selectedDocxTemplate: state.cv.selectedDocxTemplate
+      docxTemplate: state.ui.userPrefs.docxTemplate
     }),
     {equalityFn: shallowEqual}
   );
   const dispatch = useDispatch();
   const dispatches = React.useMemo(() => ({
       fetchCvHistory: (accountId) => dispatch(cvActions.fetchCvHistory(accountId)),
-      selectDocxTemplate: (docxTemplate) => dispatch(cvActions.selectDocxTemplate(docxTemplate)),
+      setDocxTemplate: (docxTemplate) => dispatch(uiActions.setDocxTemplate(docxTemplate)),
       generateCv: (accountId, locale, docxTemplate) => dispatch(cvActions.generateCv(accountId, locale, docxTemplate)),
       setHistoryViewVisible: (isVisible) => dispatch(uiActions.setHistoryViewVisible(isVisible))
     }),
@@ -61,7 +61,7 @@ const ContentPage = prps => {
   };
 
   const onGenerateCv = () =>
-    props.generateCv(props.selectedAccountId || props.authInfo.accountId, props.locale, props.selectedDocxTemplate);
+    props.generateCv(props.selectedAccountId || props.authInfo.accountId, props.locale, props.docxTemplate);
 
   const onRenderGroupHeader = (group) =>
     <Stack horizontal horizontalAlign="space-between" verticalAlign="center">
@@ -76,7 +76,7 @@ const ContentPage = prps => {
     </Stack>;
 
   const onItemClick = (_, docxTemplateItem) =>
-    props.selectDocxTemplate(docxTemplateItem.key);
+    props.setDocxTemplate(docxTemplateItem.key);
 
   const docxTemplateMenuProps = {
     items: enums.getOptions(enums.DocxTemplates, props.locale),
@@ -238,7 +238,7 @@ const ContentPage = prps => {
           </PrimaryButton>
           <Text
             style={{ display: "flex", flexDirection: "row-reverse", marginRight: "12px" }}>
-            <em>{enums.getText(enums.DocxTemplates, props.selectedDocxTemplate, props.locale)}</em>
+            <em>{enums.getText(enums.DocxTemplates, props.docxTemplate, props.locale)}</em>
           </Text>
         </TooltipHost>
       </Stack>
@@ -264,8 +264,8 @@ ContentPage.propTypes = {
   characteristicsEntity: PropTypes.object,
   selectedAccountId: PropTypes.string,
   fetchCvHistory: PropTypes.func,
-  selectedDocxTemplate: PropTypes.string,
-  selectDocxTemplate: PropTypes.func,
+  docxTemplate: PropTypes.string,
+  setDocxTemplate: PropTypes.func,
   generateCv: PropTypes.func,
   setHistoryViewVisible: PropTypes.func
 };
