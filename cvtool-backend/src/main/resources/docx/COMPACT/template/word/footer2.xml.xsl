@@ -13,11 +13,11 @@
         <xsl:variable name="contactPersonName" select="cv:businessUnit/cv:contactName"/>
 
         <w:ftr xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-               xmlns:r="http://purl.oclc.org/ooxml/officeDocument/relationships"
-               xmlns:w="http://purl.oclc.org/ooxml/wordprocessingml/main"
+               xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+               xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
                xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml"
                mc:Ignorable="w14">
-            <w:p w14:paraId="6755C19D" w14:textId="7B7732C9" w:rsidR="00307129" w:rsidRPr="002251BB"
+            <w:p w14:paraId="6755C19D" w14:textId="02294C24" w:rsidR="00307129" w:rsidRPr="00DD51DC"
                  w:rsidRDefault="00307129" w:rsidP="002251BB">
                 <w:pPr>
                     <w:pStyle w:val="Voettekst"/>
@@ -36,7 +36,7 @@
                         <w:szCs w:val="18"/>
                     </w:rPr>
                 </w:pPr>
-                <w:r w:rsidRPr="002251BB">
+                <w:r w:rsidRPr="00DD51DC">
                     <w:rPr>
                         <w:color w:val="212B46"/>
                         <w:sz w:val="18"/>
@@ -61,7 +61,7 @@
                     <w:tab/>
                 </w:r>
                 <w:hyperlink r:id="rId1" w:history="1">
-                    <w:r w:rsidRPr="002251BB">
+                    <w:r w:rsidRPr="00DD51DC">
                         <w:rPr>
                             <w:rStyle w:val="Hyperlink"/>
                             <w:sz w:val="18"/>
