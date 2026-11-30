@@ -20,8 +20,7 @@
                xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml"
                mc:Ignorable="w14 wp14">
             <w:p w14:paraId="7C80D9F2" w14:textId="7E8CF451" w:rsidR="004F0464" w:rsidRPr="00DD51DC"
-                 w:rsidRDefault="00167186"
-                 w:rsidP="006100FE">
+                 w:rsidRDefault="00167186" w:rsidP="006100FE">
                 <w:pPr>
                     <w:pStyle w:val="Voettekst"/>
                     <w:tabs>
@@ -41,15 +40,15 @@
                 </w:pPr>
                 <w:r w:rsidRPr="00167186">
                     <w:rPr>
+                        <w:noProof/>
                         <w:color w:val="FFFFFF" w:themeColor="background1"/>
                         <w:sz w:val="18"/>
                         <w:szCs w:val="18"/>
                     </w:rPr>
                     <w:drawing>
                         <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
-                                   relativeHeight="251658240"
-                                   behindDoc="1" locked="0" layoutInCell="1" allowOverlap="1" wp14:anchorId="0085D39F"
-                                   wp14:editId="10EF9891">
+                                   relativeHeight="251658240" behindDoc="1" locked="0" layoutInCell="1" allowOverlap="1"
+                                   wp14:anchorId="0085D39F" wp14:editId="10EF9891">
                             <wp:simplePos x="0" y="0"/>
                             <wp:positionH relativeFrom="page">
                                 <wp:align>left</wp:align>
@@ -112,10 +111,10 @@
                 </w:r>
                 <w:r w:rsidR="005815D4" w:rsidRPr="00DD51DC">
                     <w:rPr>
+                        <w:noProof/>
                         <w:color w:val="FFFFFF" w:themeColor="background1"/>
                         <w:sz w:val="18"/>
                         <w:szCs w:val="18"/>
-                        <w:noProof/>
                     </w:rPr>
                     <w:t>
                         <xsl:if test="$contactPersonName">
@@ -135,13 +134,13 @@
                     <w:tab/>
                 </w:r>
                 <w:hyperlink r:id="rId2" w:history="1">
-                    <w:r w:rsidR="005815D4" w:rsidRPr="005815D4">
+                    <w:r w:rsidR="005815D4" w:rsidRPr="00DD51DC">
                         <w:rPr>
                             <w:rStyle w:val="Hyperlink"/>
+                            <w:noProof/>
                             <w:color w:val="FFFFFF" w:themeColor="background1"/>
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
-                            <w:noProof/>
                         </w:rPr>
                         <w:t>
                             <xsl:value-of select="cv:businessUnit/cv:contactEmail"/>

@@ -146,8 +146,7 @@
                         <w:drawing>
                             <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
                                        relativeHeight="251645951" behindDoc="1" locked="0" layoutInCell="1"
-                                       allowOverlap="1"
-                                       wp14:anchorId="72854C67" wp14:editId="3C75EADF">
+                                       allowOverlap="1" wp14:anchorId="72854C67" wp14:editId="3C75EADF">
                                 <wp:simplePos x="0" y="0"/>
                                 <wp:positionH relativeFrom="page">
                                     <wp:align>right</wp:align>
@@ -300,8 +299,7 @@
                         <w:drawing>
                             <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
                                        relativeHeight="251659264" behindDoc="1" locked="0" layoutInCell="1"
-                                       allowOverlap="1"
-                                       wp14:anchorId="41AA082E" wp14:editId="7A62D0ED">
+                                       allowOverlap="1" wp14:anchorId="41AA082E" wp14:editId="7A62D0ED">
                                 <wp:simplePos x="0" y="0"/>
                                 <wp:positionH relativeFrom="column">
                                     <wp:posOffset>4890212</wp:posOffset>
@@ -393,9 +391,9 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>Business Analist</w:t>
+                        <w:t>mijn functie</w:t>
                         <w:tab/>
-                        <w:t>Breda</w:t>
+                        <w:t>mijn woonplaats</w:t>
                         <w:br/>
                     </w:r>
                 </w:p>
@@ -434,7 +432,7 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>25-05-1969</w:t>
+                        <w:t>mijn geboortedatum</w:t>
                         <w:br/>
                     </w:r>
                 </w:p>
@@ -549,7 +547,7 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t xml:space="preserve">Didier is een ervaren Business Analist met een bedrijfskundige achtergrond en ruime ervaring in het analyseren, optimaliseren en vertalen van bedrijfsprocessen naar effectieve IT-oplossingen. Hij beweegt zich moeiteloos op het snijvlak van business en IT en beschikt over brede expertise op het gebied van procesanalyse, requirementsmanagement, stakeholdermanagement en business impact analyses binnen complexe organisaties.</w:t>
+                        <w:t>mijn profiel 1</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="10400FE7" w14:textId="77777777" w:rsidR="00842B42" w:rsidRPr="003240E0"
@@ -584,7 +582,7 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>Door zijn ervaring binnen zowel de overheid als de commerciële sector weet Didier snel de essentie van vraagstukken te doorgronden en verschillende belangen met elkaar te verbinden. Hij vertaalt businessbehoeften naar heldere requirements, ondersteunt besluitvorming met gedegen analyses en draagt bij aan de implementatie van toekomstbestendige oplossingen. Daarbij werkt hij gestructureerd, weet hij stakeholders effectief mee te nemen in veranderingen en voelt hij zich thuis in Agile- en hybride projectomgevingen.</w:t>
+                        <w:t>mijn profiel 2</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="3EAB9422" w14:textId="77777777" w:rsidR="00842B42" w:rsidRPr="003240E0"
@@ -619,7 +617,7 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>Naast zijn inhoudelijke expertise onderscheidt Didier zich door zijn vermogen om complexe materie begrijpelijk over te brengen. Als trainer en consultant combineert hij analytisch vermogen met sterke communicatieve vaardigheden en helpt hij organisaties bij het verbeteren van processen, samenwerking en besluitvorming. Daarmee levert hij duurzame waarde voor zowel opdrachtgevers als projectteams.</w:t>
+                        <w:t>mijn profiel 3</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="4FA7A684" w14:textId="77777777" w:rsidR="00360E85" w:rsidRPr="00B2236D"
@@ -1277,7 +1275,8 @@
                             <w:right w:w="57" w:type="dxa"/>
                         </w:tblCellMar>
                         <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
-                                   w:noHBand="0" w:noVBand="1"/>
+                                   w:noHBand="0"
+                                   w:noVBand="1"/>
                     </w:tblPr>
                     <w:tblGrid>
                         <w:gridCol w:w="4021"/>
@@ -1382,7 +1381,7 @@
                                         <w:sz w:val="18"/>
                                         <w:szCs w:val="16"/>
                                     </w:rPr>
-                                    <w:t>Bedrijfskunde, Msc</w:t>
+                                    <w:t>mijn opleiding</w:t>
                                 </w:r>
                             </w:p>
                         </w:tc>
@@ -1405,7 +1404,7 @@
                                         <w:sz w:val="18"/>
                                         <w:szCs w:val="16"/>
                                     </w:rPr>
-                                    <w:t>Radboud Universiteit</w:t>
+                                    <w:t>mijn instituut</w:t>
                                 </w:r>
                             </w:p>
                         </w:tc>
@@ -1630,7 +1629,7 @@
                                         <w:sz w:val="18"/>
                                         <w:szCs w:val="18"/>
                                     </w:rPr>
-                                    <w:t>Concept Modelling for Business Analysts</w:t>
+                                    <w:t>mijn training</w:t>
                                 </w:r>
                             </w:p>
                         </w:tc>
@@ -1653,7 +1652,7 @@
                                         <w:sz w:val="18"/>
                                         <w:szCs w:val="18"/>
                                     </w:rPr>
-                                    <w:t>Adept Events</w:t>
+                                    <w:t>mijn instituut</w:t>
                                 </w:r>
                             </w:p>
                         </w:tc>
@@ -1722,7 +1721,7 @@
                                         <w:sz w:val="18"/>
                                         <w:szCs w:val="18"/>
                                     </w:rPr>
-                                    <w:t>Agile Project Management Foundation</w:t>
+                                    <w:t>mijn training</w:t>
                                 </w:r>
                             </w:p>
                         </w:tc>
@@ -1745,7 +1744,7 @@
                                         <w:sz w:val="18"/>
                                         <w:szCs w:val="18"/>
                                     </w:rPr>
-                                    <w:t>D-ICT Solutions</w:t>
+                                    <w:t>mijn instituut</w:t>
                                 </w:r>
                             </w:p>
                         </w:tc>
@@ -1874,10 +1873,7 @@
                         </w:drawing>
                     </w:r>
                     <w:r w:rsidR="0086025D" w:rsidRPr="00360E85">
-                        <w:t>W</w:t>
-                    </w:r>
-                    <w:r w:rsidR="00CC7FCE" w:rsidRPr="00360E85">
-                        <w:t>erkervaring</w:t>
+                        <w:t>Werkervaring</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="44AB5B15" w14:textId="37BDF32E" w:rsidR="0005344F" w:rsidRPr="00DE51B1"
@@ -1886,10 +1882,7 @@
                         <w:pStyle w:val="Kop1"/>
                     </w:pPr>
                     <w:r w:rsidRPr="00DE51B1">
-                        <w:t>07-</w:t>
-                    </w:r>
-                    <w:r w:rsidRPr="00360E85">
-                        <w:t>2025</w:t>
+                        <w:t>07-2025</w:t>
                     </w:r>
                     <w:r w:rsidRPr="00DE51B1">
                         <w:rPr>
@@ -1898,53 +1891,28 @@
                         <w:t xml:space="preserve"> — </w:t>
                     </w:r>
                     <w:r w:rsidRPr="00DE51B1">
-                        <w:t>06-</w:t>
-                    </w:r>
-                    <w:r w:rsidR="00360E85" w:rsidRPr="00DE51B1">
-                        <w:rPr>
-                            <w:bCs/>
-                            <w:color w:val="212B46"/>
-                        </w:rPr>
-                        <w:t>2026</w:t>
-                    </w:r>
-                    <w:r w:rsidR="00360E85" w:rsidRPr="00DE51B1">
-                        <w:rPr>
-                            <w:color w:val="55DD94"/>
-                        </w:rPr>
-                        <w:t xml:space="preserve"> </w:t>
+                        <w:t>06-2026</w:t>
                     </w:r>
                     <w:r w:rsidRPr="00DE51B1">
                         <w:rPr>
                             <w:color w:val="55DD94"/>
                         </w:rPr>
-                        <w:t xml:space="preserve">| </w:t>
+                        <w:t xml:space="preserve"> | </w:t>
                     </w:r>
                     <w:r w:rsidR="0086025D" w:rsidRPr="00BC1E10">
                         <w:rPr>
                             <w:noProof/>
                         </w:rPr>
-                        <w:t>Business Analist</w:t>
+                        <w:t>mijn rol</w:t>
                     </w:r>
                     <w:r w:rsidR="00521654" w:rsidRPr="00521654">
                         <w:rPr>
                             <w:color w:val="55DD94"/>
                         </w:rPr>
-                        <w:t xml:space="preserve"> </w:t>
-                    </w:r>
-                    <w:r w:rsidR="00521654" w:rsidRPr="00521654">
-                        <w:rPr>
-                            <w:color w:val="55DD94"/>
-                        </w:rPr>
-                        <w:t>|</w:t>
-                    </w:r>
-                    <w:r w:rsidR="00521654" w:rsidRPr="00521654">
-                        <w:rPr>
-                            <w:color w:val="55DD94"/>
-                        </w:rPr>
-                        <w:t xml:space="preserve"> </w:t>
+                        <w:t xml:space="preserve"> | </w:t>
                     </w:r>
                     <w:r w:rsidRPr="00DE51B1">
-                        <w:t>Hoogheemraadschap van Delfland</w:t>
+                        <w:t>mijn opdrachtgever</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="66A54F79" w14:textId="77777777" w:rsidR="00B231ED" w:rsidRDefault="0005344F"
@@ -1968,7 +1936,7 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>Het Hoogheemraadschap van Delfland werkte aan de verdere optimalisatie van de informatievoorziening en bedrijfsprocessen. De opdracht was gericht op het vertalen van bedrijfsbehoeften naar passende IT-oplossingen en het verbeteren van de samenwerking tussen business en IT-disciplines. Architectuurprincipes en -kaders vanuit TOGAF, ArchiMate, NORA en WILMA toegepast/geraadpleegd bij het analyseren van bedrijfsprocessen, informatiestromen en oplossingsrichtingen binnen de informatievoorziening. Bij analyses en oplossingsrichtingen rekening gehouden met relevante architectuurkaders en -principes, waarbij onder meer TOGAF en ArchiMate werden toegepast en NORA en WILMA als referentiekaders werden geraadpleegd.</w:t>
+                        <w:t>mijn situatie</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="1CC5321F" w14:textId="77777777" w:rsidR="0005344F" w:rsidRPr="00DE51B1"
@@ -1996,7 +1964,7 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>Bedrijfsprocessen, informatiestromen en afhankelijkheden tussen business en IT geanalyseerd en vertaald naar requirements en oplossingsrichtingen.</w:t>
+                        <w:t>mijn taken</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="403D611C" w14:textId="77777777" w:rsidR="0005344F" w:rsidRPr="00DE51B1"
@@ -2024,28 +1992,9 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t xml:space="preserve">Duidelijke </w:t>
-                    </w:r>
-                    <w:proofErr w:type="spellStart"/>
-                    <w:r w:rsidRPr="00DE51B1">
-                        <w:rPr>
-                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
-                            <w:color w:val="212B46"/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                        <w:t>requirements</w:t>
+                        <w:t>mijn resultaten</w:t>
                     </w:r>
                     <w:proofErr w:type="spellEnd"/>
-                    <w:r w:rsidRPr="00DE51B1">
-                        <w:rPr>
-                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
-                            <w:color w:val="212B46"/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                        <w:t xml:space="preserve"> opgesteld als basis voor verdere ontwikkeling.</w:t>
-                    </w:r>
                 </w:p>
                 <w:p w14:paraId="055184E9" w14:textId="6383854F" w:rsidR="003240E0" w:rsidRPr="003240E0"
                      w:rsidRDefault="0005344F" w:rsidP="009D25AB">
@@ -2077,25 +2026,7 @@
                             <w:szCs w:val="18"/>
                             <w:lang w:val="en-GB"/>
                         </w:rPr>
-                        <w:t xml:space="preserve">Agile, Requirements Engineering, </w:t>
-                    </w:r>
-                    <w:proofErr w:type="spellStart"/>
-                    <w:r w:rsidRPr="003240E0">
-                        <w:rPr>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                            <w:lang w:val="en-GB"/>
-                        </w:rPr>
-                        <w:t>Stakeholdermanagement</w:t>
-                    </w:r>
-                    <w:proofErr w:type="spellEnd"/>
-                    <w:r w:rsidRPr="003240E0">
-                        <w:rPr>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                            <w:lang w:val="en-GB"/>
-                        </w:rPr>
-                        <w:t>, Business Analyse</w:t>
+                        <w:t>mijn technologie &amp; tools</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="61B51256" w14:textId="0587D4E3" w:rsidR="00111569" w:rsidRPr="003240E0"
@@ -2202,34 +2133,20 @@
                             <w:noProof/>
                             <w:lang w:val="en-GB"/>
                         </w:rPr>
-                        <w:t>Business Analist</w:t>
+                        <w:t>mijn rol</w:t>
                     </w:r>
                     <w:r w:rsidR="00521654">
                         <w:rPr>
                             <w:color w:val="55DD94"/>
                             <w:lang w:val="en-GB"/>
                         </w:rPr>
-                        <w:t xml:space="preserve"> </w:t>
-                    </w:r>
-                    <w:r w:rsidR="00521654" w:rsidRPr="00DD51DC">
-                        <w:rPr>
-                            <w:color w:val="55DD94"/>
-                            <w:lang w:val="en-GB"/>
-                        </w:rPr>
-                        <w:t>|</w:t>
-                    </w:r>
-                    <w:r w:rsidR="00521654">
-                        <w:rPr>
-                            <w:color w:val="55DD94"/>
-                            <w:lang w:val="en-GB"/>
-                        </w:rPr>
-                        <w:t xml:space="preserve"> </w:t>
+                        <w:t xml:space="preserve"> | </w:t>
                     </w:r>
                     <w:r w:rsidRPr="00DD51DC">
                         <w:rPr>
                             <w:lang w:val="en-GB"/>
                         </w:rPr>
-                        <w:t>DAF Trucks N.V.</w:t>
+                        <w:t>mijn opdrachtgever</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="203A0AB6" w14:textId="41494C96" w:rsidR="0005344F" w:rsidRDefault="0005344F"
@@ -2257,7 +2174,7 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>DAF Trucks wilde de kennis rondom een legacy Repair &amp; Maintenance-systeem vastleggen en de bestaande bedrijfsprocessen inzichtelijk maken om de continuïteit en toekomstige doorontwikkeling te waarborgen.</w:t>
+                        <w:t>mijn situatie</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="6DB9BDFC" w14:textId="77777777" w:rsidR="0005344F" w:rsidRPr="00DE51B1"
@@ -2285,7 +2202,7 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>Het bestaande Repair &amp; Maintenance-systeem geïnventariseerd en gedocumenteerd.</w:t>
+                        <w:t>mijn taken</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="5C2C185A" w14:textId="77777777" w:rsidR="0005344F" w:rsidRPr="00DE51B1"
@@ -2313,7 +2230,7 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>Bedrijfsprocessen en systeemkennis duurzaam geborgd.</w:t>
+                        <w:t>mijn resultaten</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="3DB23646" w14:textId="77777777" w:rsidR="001B37F0" w:rsidRDefault="0005344F"
@@ -2328,13 +2245,7 @@
                         <w:rPr>
                             <w:lang w:val="en-GB"/>
                         </w:rPr>
-                        <w:t>Technologie &amp;</w:t>
-                    </w:r>
-                    <w:r w:rsidR="001B37F0">
-                        <w:rPr>
-                            <w:lang w:val="en-GB"/>
-                        </w:rPr>
-                        <w:t xml:space="preserve"> tools</w:t>
+                        <w:t>Technologie &amp; tools</w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="2FE0B27A" w14:textId="77777777" w:rsidR="006B453F" w:rsidRPr="006B453F"
@@ -2355,30 +2266,9 @@
                             <w:szCs w:val="18"/>
                             <w:lang w:val="en-GB"/>
                         </w:rPr>
-                        <w:t xml:space="preserve">Azure DevOps Wiki, Business Analyse, </w:t>
-                    </w:r>
-                    <w:proofErr w:type="spellStart"/>
-                    <w:r w:rsidRPr="006B453F">
-                        <w:rPr>
-                            <w:rFonts w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi"/>
-                            <w:bCs/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                            <w:lang w:val="en-GB"/>
-                        </w:rPr>
-                        <w:t>Procesanalyse</w:t>
+                        <w:t>mijn technologie &amp; tools</w:t>
                     </w:r>
                     <w:proofErr w:type="spellEnd"/>
-                    <w:r w:rsidRPr="006B453F">
-                        <w:rPr>
-                            <w:rFonts w:asciiTheme="minorHAnsi" w:hAnsiTheme="minorHAnsi"/>
-                            <w:bCs/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                            <w:lang w:val="en-GB"/>
-                        </w:rPr>
-                        <w:t>.</w:t>
-                    </w:r>
                 </w:p>
                 <w:p w14:paraId="5A2BBC0D" w14:textId="77777777" w:rsidR="006B453F" w:rsidRPr="003240E0"
                      w:rsidRDefault="006B453F" w:rsidP="006B453F">
@@ -2736,7 +2626,7 @@
                                         <w:sz w:val="18"/>
                                         <w:szCs w:val="16"/>
                                     </w:rPr>
-                                    <w:t>D-ICT Solutions</w:t>
+                                    <w:t>mijn opdrachtgever</w:t>
                                 </w:r>
                             </w:p>
                         </w:tc>
@@ -2767,7 +2657,7 @@
                                         <w:szCs w:val="16"/>
                                         <w:lang w:val="en-GB"/>
                                     </w:rPr>
-                                    <w:t>Business analist / Consultant en Trainer</w:t>
+                                    <w:t>mijn rol</w:t>
                                 </w:r>
                             </w:p>
                         </w:tc>
@@ -2862,21 +2752,7 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t xml:space="preserve">Muziek - Didier is een autodidact toetsenist en treedt regelmatig op met verschillende latin bands in Nederland en </w:t>
-                    </w:r>
-                    <w:r w:rsidR="003240E0" w:rsidRPr="00046F7D">
-                        <w:rPr>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                        <w:t>België</w:t>
-                    </w:r>
-                    <w:r w:rsidRPr="00046F7D">
-                        <w:rPr>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                        <w:t>.</w:t>
+                        <w:t xml:space="preserve">mijn interesses</w:t>
                     </w:r>
                 </w:p>
                 <w:sectPr w:rsidR="008F604A" w:rsidRPr="00046F7D" w:rsidSect="00BE578C">

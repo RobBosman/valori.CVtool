@@ -38,10 +38,10 @@
                 </w:pPr>
                 <w:r w:rsidRPr="00DD51DC">
                     <w:rPr>
+                        <w:noProof/>
                         <w:color w:val="212B46"/>
                         <w:sz w:val="18"/>
                         <w:szCs w:val="18"/>
-                        <w:noProof/>
                     </w:rPr>
                     <w:t>
                         <xsl:if test="$contactPersonName">
@@ -64,9 +64,9 @@
                     <w:r w:rsidRPr="00DD51DC">
                         <w:rPr>
                             <w:rStyle w:val="Hyperlink"/>
+                            <w:noProof/>
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
-                            <w:noProof/>
                         </w:rPr>
                         <w:t>
                             <xsl:value-of select="cv:businessUnit/cv:contactEmail"/>
