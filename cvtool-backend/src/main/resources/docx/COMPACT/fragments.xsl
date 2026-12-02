@@ -3,12 +3,11 @@
         xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
         xmlns:cv="https://ns.bransom.nl/cerios/cv/v20260101.xsd"
         exclude-result-prefixes="cv"
-        xmlns:w="http://purl.oclc.org/ooxml/wordprocessingml/main"
-        xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml"
         xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing"
-        xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml"
-        xmlns:wp="http://purl.oclc.org/ooxml/drawingml/wordprocessingDrawing"
-        xmlns:a="http://purl.oclc.org/ooxml/drawingml/main"
+        xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
+        xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+        xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml"
+        xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
         version="1.0">
 
     <xsl:import href="../translations.xsl"/>
@@ -121,17 +120,22 @@
             </xsl:when>
             <xsl:otherwise>
                 <!-- plain text; no list item -->
-                <w:p w14:paraId="1E4DCC74" w14:textId="190F3819" w:rsidR="0004532F" w:rsidRDefault="0004532F"
-                     w:rsidP="000E5868">
+                <w:p w14:paraId="025E7465" w14:textId="68E21C1D" w:rsidR="00842B42" w:rsidRPr="003240E0"
+                     w:rsidRDefault="00864867" w:rsidP="00864867">
                     <w:pPr>
                         <w:pStyle w:val="BasicParagraph"/>
                         <w:suppressAutoHyphens/>
+                        <w:rPr>
+                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
+                            <w:color w:val="212B46"/>
+                            <w:sz w:val="18"/>
+                            <w:szCs w:val="18"/>
+                        </w:rPr>
                     </w:pPr>
                     <w:proofErr w:type="spellStart"/>
-                    <w:r>
+                    <w:r w:rsidRPr="003240E0">
                         <w:rPr>
-                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"
-                                      w:cs="Plus Jakarta Sans"/>
+                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
                             <w:color w:val="212B46"/>
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
@@ -558,7 +562,7 @@
                                         </a:ln>
                                     </wp:spPr>
                                     <wp:txbx>
-                                        <wne:txbxContent>
+                                        <w:txbxContent>
                                             <w:p w14:paraId="71D1695A" w14:textId="0B233B53" w:rsidR="00B2333C"
                                                  w:rsidRPr="00DE51B1" w:rsidRDefault="00B2333C" w:rsidP="00B2333C">
                                                 <w:pPr>
@@ -755,7 +759,7 @@
                                                 </w:p>
                                                 <xsl:apply-templates select="cv:keywords" mode="markdown"/>
                                             </xsl:if>
-                                        </wne:txbxContent>
+                                        </w:txbxContent>
                                     </wp:txbx>
                                     <wp:bodyPr rot="0" spcFirstLastPara="0" vertOverflow="overflow"
                                                horzOverflow="overflow" vert="horz" wrap="square" lIns="90000"

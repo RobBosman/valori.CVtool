@@ -28,6 +28,10 @@
                     xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
                     xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml"
                     xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"
+                    xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
+                    xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main"
+                    xmlns:asvg="http://schemas.microsoft.com/office/drawing/2016/SVG/main"
+                    xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"
                     mc:Ignorable="w14 wp14">
             <w:body>
                 <w:p w14:paraId="69BA1EDB" w14:textId="4CED08C2" w:rsidR="00D32CC9" w:rsidRDefault="00BE578C"
@@ -66,7 +70,7 @@
                                 <wp:wrapNone/>
                                 <wp:docPr id="1195674639" name="Tekstvak 17"/>
                                 <wp:cNvGraphicFramePr/>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData
                                             uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
                                         <wps:wsp>
@@ -103,15 +107,9 @@
                                                                 <w:sz w:val="58"/>
                                                                 <w:szCs w:val="58"/>
                                                             </w:rPr>
-                                                            <w:t xml:space="preserve">Didier </w:t>
-                                                        </w:r>
-                                                        <w:r w:rsidR="00B140A4" w:rsidRPr="00B140A4">
-                                                            <w:rPr>
-                                                                <w:color w:val="FFFFFF" w:themeColor="background1"/>
-                                                                <w:sz w:val="58"/>
-                                                                <w:szCs w:val="58"/>
-                                                            </w:rPr>
-                                                            <w:t>Larmonie</w:t>
+                                                            <w:t>
+                                                                <xsl:value-of select="cv:account/cv:name"/>
+                                                            </w:t>
                                                         </w:r>
                                                     </w:p>
                                                 </w:txbxContent>
@@ -159,12 +157,11 @@
                                 <wp:wrapNone/>
                                 <wp:docPr id="704115198" name="Picture 1"/>
                                 <wp:cNvGraphicFramePr>
-                                    <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
-                                                         noChangeAspect="1"/>
+                                    <a:graphicFrameLocks noChangeAspect="1"/>
                                 </wp:cNvGraphicFramePr>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
-                                        <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                                        <pic:pic>
                                             <pic:nvPicPr>
                                                 <pic:cNvPr id="704115198" name=""/>
                                                 <pic:cNvPicPr/>
@@ -217,7 +214,7 @@
                                 <wp:wrapNone/>
                                 <wp:docPr id="2015815561" name="Oval 4"/>
                                 <wp:cNvGraphicFramePr/>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData
                                             uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
                                         <wps:wsp>
@@ -238,9 +235,7 @@
                                                                     <xsl:value-of
                                                                             select="'{28A0092B-C50C-407E-A947-70E740481C1C}'"/>
                                                                 </xsl:attribute>
-                                                                <a14:useLocalDpi
-                                                                        xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main"
-                                                                        val="0"/>
+                                                                <a14:useLocalDpi val="0"/>
                                                             </a:ext>
                                                         </a:extLst>
                                                     </a:blip>
@@ -312,12 +307,11 @@
                                 <wp:wrapNone/>
                                 <wp:docPr id="1727648750" name="Graphic 10"/>
                                 <wp:cNvGraphicFramePr>
-                                    <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
-                                                         noChangeAspect="1"/>
+                                    <a:graphicFrameLocks noChangeAspect="1"/>
                                 </wp:cNvGraphicFramePr>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
-                                        <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                                        <pic:pic>
                                             <pic:nvPicPr>
                                                 <pic:cNvPr id="1727648750" name="Graphic 1727648750"/>
                                                 <pic:cNvPicPr/>
@@ -330,9 +324,7 @@
                                                                 <xsl:value-of
                                                                         select="'{96DAC541-7B7A-43D3-8B79-37D633B846F1}'"/>
                                                             </xsl:attribute>
-                                                            <asvg:svgBlip
-                                                                    xmlns:asvg="http://schemas.microsoft.com/office/drawing/2016/SVG/main"
-                                                                    r:embed="rId12"/>
+                                                            <asvg:svgBlip r:embed="rId12"/>
                                                         </a:ext>
                                                     </a:extLst>
                                                 </a:blip>
@@ -367,9 +359,17 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>FUNCTIE</w:t>
+                        <w:t>
+                            <xsl:call-template name="translate">
+                                <xsl:with-param name="text" select="'FUNCTIE'"/>
+                            </xsl:call-template>
+                        </w:t>
                         <w:tab/>
-                        <w:t>WOONPLAATS</w:t>
+                        <w:t>
+                            <xsl:call-template name="translate">
+                                <xsl:with-param name="text" select="'WOONPLAATS'"/>
+                            </xsl:call-template>
+                        </w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="29C068C3" w14:textId="7C989810" w:rsidR="005068C7" w:rsidRDefault="005068C7"
@@ -391,9 +391,13 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>mijn functie</w:t>
+                        <w:t>
+                            <xsl:value-of select="$characteristics/cv:role"/>
+                        </w:t>
                         <w:tab/>
-                        <w:t>mijn woonplaats</w:t>
+                        <w:t>
+                            <xsl:value-of select="cv:account/cv:residence"/>
+                        </w:t>
                         <w:br/>
                     </w:r>
                 </w:p>
@@ -413,7 +417,11 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>GEBOORTEDATUM</w:t>
+                        <w:t>
+                            <xsl:call-template name="translate">
+                                <xsl:with-param name="text" select="'GEBOORTEDATUM'"/>
+                            </xsl:call-template>
+                        </w:t>
                     </w:r>
                 </w:p>
                 <w:p w14:paraId="75EB758E" w14:textId="39B7CFD3" w:rsidR="001B37F0" w:rsidRPr="001B37F0"
@@ -432,7 +440,9 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
-                        <w:t>mijn geboortedatum</w:t>
+                        <w:t>
+                            <xsl:apply-templates select="cv:account/cv:dateOfBirth" mode="date-numeric"/>
+                        </w:t>
                         <w:br/>
                     </w:r>
                 </w:p>
@@ -478,7 +488,7 @@
                                 <wp:wrapNone/>
                                 <wp:docPr id="1110567552" name="Straight Connector 15"/>
                                 <wp:cNvGraphicFramePr/>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData
                                             uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
                                         <wps:wsp>
@@ -525,66 +535,14 @@
                         </w:drawing>
                     </w:r>
                     <w:r w:rsidR="00864867" w:rsidRPr="00A737A8">
-                        <w:t>Persoonlijk profiel</w:t>
+                        <w:t>
+                            <xsl:call-template name="translate">
+                                <xsl:with-param name="text" select="'Persoonlijk profiel'"/>
+                            </xsl:call-template>
+                        </w:t>
                     </w:r>
                 </w:p>
-                <w:p w14:paraId="025E7465" w14:textId="68E21C1D" w:rsidR="00842B42" w:rsidRPr="003240E0"
-                     w:rsidRDefault="00864867" w:rsidP="00864867">
-                    <w:pPr>
-                        <w:pStyle w:val="BasicParagraph"/>
-                        <w:suppressAutoHyphens/>
-                        <w:rPr>
-                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
-                            <w:color w:val="auto"/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                    </w:pPr>
-                    <w:r w:rsidRPr="003240E0">
-                        <w:rPr>
-                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
-                            <w:color w:val="auto"/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                        <w:t>mijn profiel 1</w:t>
-                    </w:r>
-                </w:p>
-                <w:p w14:paraId="10400FE7" w14:textId="77777777" w:rsidR="00842B42" w:rsidRPr="003240E0"
-                     w:rsidRDefault="00842B42" w:rsidP="00864867">
-                    <w:pPr>
-                        <w:pStyle w:val="BasicParagraph"/>
-                        <w:suppressAutoHyphens/>
-                        <w:rPr>
-                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
-                            <w:color w:val="auto"/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                    </w:pPr>
-                </w:p>
-                <w:p w14:paraId="59BB478D" w14:textId="77777777" w:rsidR="00864867" w:rsidRPr="003240E0"
-                     w:rsidRDefault="00864867" w:rsidP="00864867">
-                    <w:pPr>
-                        <w:pStyle w:val="BasicParagraph"/>
-                        <w:suppressAutoHyphens/>
-                        <w:rPr>
-                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
-                            <w:color w:val="auto"/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                    </w:pPr>
-                    <w:r w:rsidRPr="003240E0">
-                        <w:rPr>
-                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
-                            <w:color w:val="auto"/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                        <w:t>mijn profiel 2</w:t>
-                    </w:r>
-                </w:p>
+                <xsl:apply-templates select="$profile" mode="markdown"/>
                 <w:p w14:paraId="3EAB9422" w14:textId="77777777" w:rsidR="00842B42" w:rsidRPr="003240E0"
                      w:rsidRDefault="00842B42" w:rsidP="00864867">
                     <w:pPr>
@@ -592,33 +550,11 @@
                         <w:suppressAutoHyphens/>
                         <w:rPr>
                             <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
                     </w:pPr>
-                </w:p>
-                <w:p w14:paraId="0D6EE0D8" w14:textId="394D7627" w:rsidR="00360E85" w:rsidRDefault="00864867"
-                     w:rsidP="00864867">
-                    <w:pPr>
-                        <w:pStyle w:val="BasicParagraph"/>
-                        <w:suppressAutoHyphens/>
-                        <w:rPr>
-                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
-                            <w:color w:val="auto"/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                    </w:pPr>
-                    <w:r w:rsidRPr="003240E0">
-                        <w:rPr>
-                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
-                            <w:color w:val="auto"/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                        <w:t>mijn profiel 3</w:t>
-                    </w:r>
                 </w:p>
                 <w:p w14:paraId="4FA7A684" w14:textId="77777777" w:rsidR="00360E85" w:rsidRPr="00B2236D"
                      w:rsidRDefault="00360E85" w:rsidP="00864867">
@@ -627,7 +563,7 @@
                         <w:suppressAutoHyphens/>
                         <w:rPr>
                             <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:sz w:val="18"/>
                             <w:szCs w:val="18"/>
                         </w:rPr>
@@ -655,7 +591,7 @@
                                 <wp:wrapNone/>
                                 <wp:docPr id="901486949" name="Straight Connector 15"/>
                                 <wp:cNvGraphicFramePr/>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData
                                             uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
                                         <wps:wsp>
@@ -740,7 +676,7 @@
                             <w:rStyle w:val="A1"/>
                             <w:b/>
                             <w:bCs w:val="0"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:sz w:val="14"/>
                             <w:szCs w:val="14"/>
                             <w:lang w:val="nl-NL"/>
@@ -752,7 +688,7 @@
                             <w:rStyle w:val="A1"/>
                             <w:b/>
                             <w:bCs w:val="0"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:lang w:val="nl-NL"/>
                         </w:rPr>
                         <w:t>Talenkennis</w:t>
@@ -799,7 +735,7 @@
                             <w:rFonts w:cstheme="majorBidi"/>
                             <w:b/>
                             <w:bCs w:val="0"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:szCs w:val="32"/>
                             <w:lang w:val="nl-NL"/>
                         </w:rPr>
@@ -810,7 +746,7 @@
                             <w:rFonts w:cstheme="majorBidi"/>
                             <w:b/>
                             <w:bCs w:val="0"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:szCs w:val="32"/>
                             <w:lang w:val="nl-NL"/>
                         </w:rPr>
@@ -858,7 +794,7 @@
                             <w:rFonts w:cstheme="majorBidi"/>
                             <w:b/>
                             <w:bCs w:val="0"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:szCs w:val="32"/>
                             <w:lang w:val="nl-NL"/>
                         </w:rPr>
@@ -872,7 +808,7 @@
                             <w:rFonts w:cstheme="majorBidi"/>
                             <w:b/>
                             <w:bCs w:val="0"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:szCs w:val="32"/>
                             <w:lang w:val="nl-NL"/>
                         </w:rPr>
@@ -919,7 +855,7 @@
                             <w:rFonts w:cstheme="majorBidi"/>
                             <w:b/>
                             <w:bCs w:val="0"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:szCs w:val="32"/>
                             <w:lang w:val="nl-NL"/>
                         </w:rPr>
@@ -930,7 +866,7 @@
                             <w:rFonts w:cstheme="majorBidi"/>
                             <w:b/>
                             <w:bCs w:val="0"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:szCs w:val="32"/>
                             <w:lang w:val="nl-NL"/>
                         </w:rPr>
@@ -983,7 +919,7 @@
                             <w:rFonts w:cstheme="majorBidi"/>
                             <w:b/>
                             <w:bCs w:val="0"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:szCs w:val="32"/>
                             <w:lang w:val="nl-NL"/>
                         </w:rPr>
@@ -1032,7 +968,7 @@
                             <w:rFonts w:cstheme="majorBidi"/>
                             <w:b/>
                             <w:bCs w:val="0"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:szCs w:val="32"/>
                             <w:lang w:val="nl-NL"/>
                         </w:rPr>
@@ -1043,7 +979,7 @@
                             <w:rFonts w:cstheme="majorBidi"/>
                             <w:b/>
                             <w:bCs w:val="0"/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                             <w:szCs w:val="32"/>
                             <w:lang w:val="nl-NL"/>
                         </w:rPr>
@@ -1064,7 +1000,7 @@
                         <w:rPr>
                             <w:rStyle w:val="Cerios-niveau"/>
                             <w:noProof/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                         </w:rPr>
                     </w:pPr>
                     <w:r w:rsidRPr="00462426">
@@ -1097,7 +1033,7 @@
                         <w:rPr>
                             <w:rStyle w:val="Cerios-niveau"/>
                             <w:noProof/>
-                            <w:color w:val="auto"/>
+                            <w:color w:val="212B46"/>
                         </w:rPr>
                     </w:pPr>
                 </w:p>
@@ -1147,7 +1083,7 @@
                                 <wp:wrapNone/>
                                 <wp:docPr id="1713514813" name="Straight Connector 15"/>
                                 <wp:cNvGraphicFramePr/>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData
                                             uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
                                         <wps:wsp>
@@ -1211,12 +1147,11 @@
                                 <wp:wrapNone/>
                                 <wp:docPr id="1274544615" name="Picture 1"/>
                                 <wp:cNvGraphicFramePr>
-                                    <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
-                                                         noChangeAspect="1"/>
+                                    <a:graphicFrameLocks noChangeAspect="1"/>
                                 </wp:cNvGraphicFramePr>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
-                                        <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                                        <pic:pic>
                                             <pic:nvPicPr>
                                                 <pic:cNvPr id="1274544615" name=""/>
                                                 <pic:cNvPicPr/>
@@ -1826,7 +1761,7 @@
                                 <wp:wrapNone/>
                                 <wp:docPr id="379591539" name="Straight Connector 15"/>
                                 <wp:cNvGraphicFramePr/>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData
                                             uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
                                         <wps:wsp>
@@ -2053,7 +1988,7 @@
                                 <wp:effectExtent l="0" t="0" r="0" b="0"/>
                                 <wp:docPr id="1775637778" name="Straight Connector 15"/>
                                 <wp:cNvGraphicFramePr/>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData
                                             uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
                                         <wps:wsp>
@@ -2295,7 +2230,7 @@
                                 <wp:effectExtent l="0" t="0" r="0" b="0"/>
                                 <wp:docPr id="1778055031" name="Straight Connector 15"/>
                                 <wp:cNvGraphicFramePr/>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData
                                             uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
                                         <wps:wsp>
@@ -2358,7 +2293,7 @@
                                 <wp:wrapNone/>
                                 <wp:docPr id="1026858852" name="Straight Connector 15"/>
                                 <wp:cNvGraphicFramePr/>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                                <a:graphic>
                                     <a:graphicData
                                             uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
                                         <wps:wsp>
@@ -2452,7 +2387,7 @@
                                         <w:rFonts w:cstheme="majorBidi"/>
                                         <w:b/>
                                         <w:bCs w:val="0"/>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                         <w:szCs w:val="32"/>
                                         <w:lang w:val="en-US"/>
                                     </w:rPr>
@@ -2463,7 +2398,7 @@
                                         <w:rFonts w:cstheme="majorBidi"/>
                                         <w:b/>
                                         <w:bCs w:val="0"/>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                         <w:szCs w:val="32"/>
                                         <w:lang w:val="en-US"/>
                                     </w:rPr>
@@ -2506,7 +2441,7 @@
                                         <w:rStyle w:val="A1"/>
                                         <w:b/>
                                         <w:bCs w:val="0"/>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                     </w:rPr>
                                     <w:t>Opdrachtgever</w:t>
                                 </w:r>
@@ -2531,7 +2466,7 @@
                                         <w:rStyle w:val="A1"/>
                                         <w:b/>
                                         <w:bCs w:val="0"/>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                     </w:rPr>
                                     <w:t>Functie</w:t>
                                 </w:r>
@@ -2557,14 +2492,14 @@
                                 <w:pPr>
                                     <w:pStyle w:val="BasicParagraph"/>
                                     <w:rPr>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                     </w:rPr>
                                 </w:pPr>
                                 <w:r w:rsidRPr="00046F7D">
                                     <w:rPr>
                                         <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
                                         <w:noProof/>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                         <w:sz w:val="18"/>
                                         <w:szCs w:val="16"/>
                                     </w:rPr>
@@ -2586,14 +2521,14 @@
                                 <w:pPr>
                                     <w:pStyle w:val="BasicParagraph"/>
                                     <w:rPr>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                     </w:rPr>
                                 </w:pPr>
                                 <w:r w:rsidRPr="00046F7D">
                                     <w:rPr>
                                         <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
                                         <w:noProof/>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                         <w:sz w:val="18"/>
                                         <w:szCs w:val="16"/>
                                     </w:rPr>
@@ -2615,14 +2550,14 @@
                                     <w:pStyle w:val="BasicParagraph"/>
                                     <w:keepLines/>
                                     <w:rPr>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                     </w:rPr>
                                 </w:pPr>
                                 <w:r w:rsidRPr="00046F7D">
                                     <w:rPr>
                                         <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
                                         <w:noProof/>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                         <w:sz w:val="18"/>
                                         <w:szCs w:val="16"/>
                                     </w:rPr>
@@ -2644,7 +2579,7 @@
                                     <w:pStyle w:val="BasicParagraph"/>
                                     <w:keepLines/>
                                     <w:rPr>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                         <w:lang w:val="en-GB"/>
                                     </w:rPr>
                                 </w:pPr>
@@ -2652,7 +2587,7 @@
                                     <w:rPr>
                                         <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
                                         <w:noProof/>
-                                        <w:color w:val="auto"/>
+                                        <w:color w:val="212B46"/>
                                         <w:sz w:val="18"/>
                                         <w:szCs w:val="16"/>
                                         <w:lang w:val="en-GB"/>
@@ -2670,91 +2605,99 @@
                         </w:rPr>
                     </w:pPr>
                 </w:p>
-                <w:p w14:paraId="0D91D09B" w14:textId="63EF512F" w:rsidR="00222CB1" w:rsidRPr="00DD51DC"
-                     w:rsidRDefault="001B37F0" w:rsidP="001B37F0">
-                    <w:pPr>
-                        <w:pStyle w:val="Titel"/>
-                    </w:pPr>
-                    <w:r w:rsidRPr="00046F7D">
-                        <w:drawing>
-                            <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
-                                       relativeHeight="251692032" behindDoc="0" locked="0" layoutInCell="1"
-                                       allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5B1FF0D4">
-                                <wp:simplePos x="0" y="0"/>
-                                <wp:positionH relativeFrom="column">
-                                    <wp:posOffset>3175</wp:posOffset>
-                                </wp:positionH>
-                                <wp:positionV relativeFrom="paragraph">
-                                    <wp:posOffset>295593</wp:posOffset>
-                                </wp:positionV>
-                                <wp:extent cx="701675" cy="0"/>
-                                <wp:effectExtent l="0" t="0" r="0" b="0"/>
-                                <wp:wrapNone/>
-                                <wp:docPr id="1376504298" name="Straight Connector 15"/>
-                                <wp:cNvGraphicFramePr/>
-                                <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
-                                    <a:graphicData
-                                            uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
-                                        <wps:wsp>
-                                            <wps:cNvCnPr/>
-                                            <wps:spPr>
-                                                <a:xfrm flipV="1">
-                                                    <a:off x="0" y="0"/>
-                                                    <a:ext cx="701675" cy="0"/>
-                                                </a:xfrm>
-                                                <a:prstGeom prst="line">
-                                                    <a:avLst/>
-                                                </a:prstGeom>
-                                                <a:ln>
-                                                    <a:solidFill>
-                                                        <a:srgbClr val="55DD94"/>
-                                                    </a:solidFill>
-                                                </a:ln>
-                                            </wps:spPr>
-                                            <wps:style>
-                                                <a:lnRef idx="2">
-                                                    <a:schemeClr val="accent6"/>
-                                                </a:lnRef>
-                                                <a:fillRef idx="0">
-                                                    <a:schemeClr val="accent6"/>
-                                                </a:fillRef>
-                                                <a:effectRef idx="1">
-                                                    <a:schemeClr val="accent6"/>
-                                                </a:effectRef>
-                                                <a:fontRef idx="minor">
-                                                    <a:schemeClr val="tx1"/>
-                                                </a:fontRef>
-                                            </wps:style>
-                                            <wps:bodyPr/>
-                                        </wps:wsp>
-                                    </a:graphicData>
-                                </a:graphic>
-                                <wp14:sizeRelH relativeFrom="margin">
-                                    <wp14:pctWidth>0</wp14:pctWidth>
-                                </wp14:sizeRelH>
-                                <wp14:sizeRelV relativeFrom="margin">
-                                    <wp14:pctHeight>0</wp14:pctHeight>
-                                </wp14:sizeRelV>
-                            </wp:anchor>
-                        </w:drawing>
-                    </w:r>
-                    <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
-                        <w:t>Interesses</w:t>
-                    </w:r>
-                </w:p>
-                <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
-                     w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
-                    <w:pPr>
-                        <w:spacing w:before="240"/>
-                    </w:pPr>
-                    <w:r w:rsidRPr="00046F7D">
-                        <w:rPr>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
-                        </w:rPr>
-                        <w:t xml:space="preserve">mijn interesses</w:t>
-                    </w:r>
-                </w:p>
+                <xsl:if test="$characteristics/cv:interests">
+                    <w:p w14:paraId="0D91D09B" w14:textId="63EF512F" w:rsidR="00222CB1" w:rsidRPr="00DD51DC"
+                         w:rsidRDefault="001B37F0" w:rsidP="001B37F0">
+                        <w:pPr>
+                            <w:pStyle w:val="Titel"/>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00046F7D">
+                            <w:drawing>
+                                <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
+                                           relativeHeight="251692032" behindDoc="0" locked="0" layoutInCell="1"
+                                           allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5B1FF0D4">
+                                    <wp:simplePos x="0" y="0"/>
+                                    <wp:positionH relativeFrom="column">
+                                        <wp:posOffset>3175</wp:posOffset>
+                                    </wp:positionH>
+                                    <wp:positionV relativeFrom="paragraph">
+                                        <wp:posOffset>295593</wp:posOffset>
+                                    </wp:positionV>
+                                    <wp:extent cx="701675" cy="0"/>
+                                    <wp:effectExtent l="0" t="0" r="0" b="0"/>
+                                    <wp:wrapNone/>
+                                    <wp:docPr id="1376504298" name="Straight Connector 15"/>
+                                    <wp:cNvGraphicFramePr/>
+                                    <a:graphic>
+                                        <a:graphicData
+                                                uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+                                            <wps:wsp>
+                                                <wps:cNvCnPr/>
+                                                <wps:spPr>
+                                                    <a:xfrm flipV="1">
+                                                        <a:off x="0" y="0"/>
+                                                        <a:ext cx="701675" cy="0"/>
+                                                    </a:xfrm>
+                                                    <a:prstGeom prst="line">
+                                                        <a:avLst/>
+                                                    </a:prstGeom>
+                                                    <a:ln>
+                                                        <a:solidFill>
+                                                            <a:srgbClr val="55DD94"/>
+                                                        </a:solidFill>
+                                                    </a:ln>
+                                                </wps:spPr>
+                                                <wps:style>
+                                                    <a:lnRef idx="2">
+                                                        <a:schemeClr val="accent6"/>
+                                                    </a:lnRef>
+                                                    <a:fillRef idx="0">
+                                                        <a:schemeClr val="accent6"/>
+                                                    </a:fillRef>
+                                                    <a:effectRef idx="1">
+                                                        <a:schemeClr val="accent6"/>
+                                                    </a:effectRef>
+                                                    <a:fontRef idx="minor">
+                                                        <a:schemeClr val="tx1"/>
+                                                    </a:fontRef>
+                                                </wps:style>
+                                                <wps:bodyPr/>
+                                            </wps:wsp>
+                                        </a:graphicData>
+                                    </a:graphic>
+                                    <wp14:sizeRelH relativeFrom="margin">
+                                        <wp14:pctWidth>0</wp14:pctWidth>
+                                    </wp14:sizeRelH>
+                                    <wp14:sizeRelV relativeFrom="margin">
+                                        <wp14:pctHeight>0</wp14:pctHeight>
+                                    </wp14:sizeRelV>
+                                </wp:anchor>
+                            </w:drawing>
+                        </w:r>
+                        <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
+                            <w:t>
+                                <xsl:call-template name="translate">
+                                    <xsl:with-param name="text" select="'Interesses'"/>
+                                </xsl:call-template>
+                            </w:t>
+                        </w:r>
+                    </w:p>
+                    <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
+                         w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
+                        <w:pPr>
+                            <w:spacing w:before="240"/>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00046F7D">
+                            <w:rPr>
+                                <w:sz w:val="18"/>
+                                <w:szCs w:val="18"/>
+                            </w:rPr>
+                            <w:t>
+                                <xsl:value-of select="$characteristics/cv:interests"/>
+                            </w:t>
+                        </w:r>
+                    </w:p>
+                </xsl:if>
                 <w:sectPr w:rsidR="008F604A" w:rsidRPr="00046F7D" w:rsidSect="00BE578C">
                     <w:type w:val="continuous"/>
                     <w:pgSz w:w="11906" w:h="16838"/>
