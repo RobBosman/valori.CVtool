@@ -596,27 +596,18 @@
             </w:r>
         </w:p>
         <xsl:if test="cv:assignment">
-            <w:p w14:paraId="203A0AB6" w14:textId="41494C96" w:rsidR="0005344F" w:rsidRDefault="0005344F"
-                 w:rsidP="009F181C">
-                <w:r w:rsidRPr="006B453F">
-                    <w:rPr>
-                        <w:rStyle w:val="Kop2Char"/>
-                        <w:spacing w:after="0"/>
-                    </w:rPr>
+            <w:p w14:paraId="6DB9BDFC" w14:textId="77777777" w:rsidR="0005344F" w:rsidRPr="00DE51B1"
+                 w:rsidRDefault="0005344F" w:rsidP="001B37F0">
+                <w:pPr>
+                    <w:pStyle w:val="Kop2"/>
+                    <w:spacing w:after="0"/>
+                </w:pPr>
+                <w:r w:rsidRPr="00DE51B1">
                     <w:t>
                         <xsl:call-template name="translate">
                             <xsl:with-param name="text" select="'Situatie'"/>
                         </xsl:call-template>
                     </w:t>
-                </w:r>
-                <w:r w:rsidR="009F181C">
-                    <w:rPr>
-                        <w:b/>
-                        <w:bCs/>
-                        <w:noProof/>
-                        <w:color w:val="212B46"/>
-                        <w:szCs w:val="22"/>
-                    </w:rPr>
                 </w:r>
             </w:p>
             <xsl:apply-templates select="cv:assignment" mode="markdown"/>
