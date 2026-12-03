@@ -855,7 +855,9 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="16"/>
                         </w:rPr>
-                        <w:t><xsl:apply-templates select="." mode="client"/></w:t>
+                        <w:t>
+                            <xsl:apply-templates select="." mode="client"/>
+                        </w:t>
                     </w:r>
                 </w:p>
             </w:tc>
@@ -884,7 +886,9 @@
                             <w:sz w:val="18"/>
                             <w:szCs w:val="16"/>
                         </w:rPr>
-                        <w:t><xsl:value-of select="cv:role"/></w:t>
+                        <w:t>
+                            <xsl:value-of select="cv:role"/>
+                        </w:t>
                     </w:r>
                 </w:p>
             </w:tc>
@@ -893,10 +897,10 @@
 
     <!-- PUBLICATION -->
     <xsl:template match="cv:publication">
-        <w:p w14:paraId="723A7055" w14:textId="6537F84F" w:rsidR="00CC7FCE" w:rsidRPr="00CC7FCE"
-             w:rsidRDefault="00CC7FCE" w:rsidP="00CC7FCE">
+        <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
+             w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
             <w:pPr>
-                <w:spacing w:before="12pt"/>
+                <w:spacing w:before="12pt" w:after="0"/>
                 <w:noProof/>
                 <w:keepNext/>
             </w:pPr>
@@ -948,54 +952,45 @@
                 </w:t>
             </w:r>
         </w:p>
-        <w:p w14:paraId="1E4DCC74" w14:textId="190F3819" w:rsidR="0004532F"
-             w:rsidRDefault="0004532F" w:rsidP="000E5868">
-            <w:pPr>
-                <w:pStyle w:val="BasicParagraph"/>
-                <w:spacing w:after="12pt"/>
-                <w:ind w:end="276.65pt"/>
-                <w:suppressAutoHyphens/>
-                <w:rPr>
-                    <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"
-                              w:cs="Plus Jakarta Sans"/>
-                    <w:color w:val="212B46"/>
-                    <w:sz w:val="18"/>
-                    <w:szCs w:val="18"/>
-                </w:rPr>
-            </w:pPr>
-            <w:proofErr w:type="spellStart"/>
-            <w:r>
-                <w:rPr>
-                    <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"
-                              w:cs="Plus Jakarta Sans"/>
-                    <w:color w:val="212B46"/>
-                    <w:sz w:val="18"/>
-                    <w:szCs w:val="18"/>
-                </w:rPr>
-                <w:t>
-                    <xsl:value-of select="cv:description"/>
-                </w:t>
-            </w:r>
-            <w:proofErr w:type="spellEnd"/>
-        </w:p>
+        <xsl:if test="cv:description">
+            <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
+                 w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
+                <w:pPr>
+                    <w:pStyle w:val="BasicParagraph"/>
+                    <w:ind w:end="276.65pt"/>
+                    <w:suppressAutoHyphens/>
+                    <w:rPr>
+                        <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
+                        <w:color w:val="212B46"/>
+                        <w:sz w:val="18"/>
+                        <w:szCs w:val="18"/>
+                    </w:rPr>
+                </w:pPr>
+                <w:proofErr w:type="spellStart"/>
+                <w:r>
+                    <w:rPr>
+                        <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
+                        <w:color w:val="212B46"/>
+                        <w:sz w:val="18"/>
+                        <w:szCs w:val="18"/>
+                    </w:rPr>
+                    <w:t>
+                        <xsl:value-of select="cv:description"/>
+                    </w:t>
+                </w:r>
+                <w:proofErr w:type="spellEnd"/>
+            </w:p>
+        </xsl:if>
     </xsl:template>
 
     <!-- REFERENCE -->
     <xsl:template match="cv:reference">
-        <w:p w14:paraId="723A7055" w14:textId="6537F84F" w:rsidR="00CC7FCE" w:rsidRPr="00CC7FCE"
-             w:rsidRDefault="00CC7FCE" w:rsidP="00CC7FCE">
+        <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
+             w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
             <w:pPr>
-                <w:spacing w:before="12pt"/>
-                <w:keepNext/>
-                <w:rPr>
-                    <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
-                    <w:b/>
-                    <w:bCs/>
-                    <w:sz w:val="22"/>
-                    <w:szCs w:val="22"/>
-                    <w:color w:val="212B46"/>
-                </w:rPr>
+                <w:spacing w:before="12pt" w:after="0"/>
                 <w:noProof/>
+                <w:keepNext/>
             </w:pPr>
             <xsl:if test="cv:year">
                 <w:r w:rsidRPr="00CC7FCE">
@@ -1003,8 +998,6 @@
                         <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
                         <w:b/>
                         <w:bCs/>
-                        <w:sz w:val="22"/>
-                        <w:szCs w:val="22"/>
                         <w:color w:val="212B46"/>
                     </w:rPr>
                     <w:t>
@@ -1014,8 +1007,6 @@
                 <w:r w:rsidRPr="00CC7FCE">
                     <w:rPr>
                         <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
-                        <w:sz w:val="22"/>
-                        <w:szCs w:val="22"/>
                         <w:color w:val="55DD94"/>
                     </w:rPr>
                     <w:t xml:space="preserve"> | </w:t>
@@ -1026,8 +1017,6 @@
                     <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
                     <w:b/>
                     <w:bCs/>
-                    <w:sz w:val="22"/>
-                    <w:szCs w:val="22"/>
                     <w:color w:val="212B46"/>
                 </w:rPr>
                 <w:t>
@@ -1037,8 +1026,6 @@
             <w:r w:rsidRPr="00CC7FCE">
                 <w:rPr>
                     <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
-                    <w:sz w:val="22"/>
-                    <w:szCs w:val="22"/>
                     <w:color w:val="55DD94"/>
                 </w:rPr>
                 <w:t xml:space="preserve"> | </w:t>
@@ -1048,8 +1035,6 @@
                     <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans"/>
                     <w:b/>
                     <w:bCs/>
-                    <w:sz w:val="22"/>
-                    <w:szCs w:val="22"/>
                     <w:color w:val="212B46"/>
                 </w:rPr>
                 <w:t>
@@ -1064,8 +1049,19 @@
             </w:r>
         </w:p>
         <xsl:if test="cv:description">
-            <w:p w14:paraId="1E4DCC74" w14:textId="190F3819" w:rsidR="0004532F"
-                 w:rsidRDefault="0004532F" w:rsidP="000E5868">
+            <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
+                 w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
+                <w:pPr>
+                    <w:pStyle w:val="BasicParagraph"/>
+                    <w:ind w:end="276.65pt"/>
+                    <w:suppressAutoHyphens/>
+                    <w:rPr>
+                        <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
+                        <w:color w:val="212B46"/>
+                        <w:sz w:val="18"/>
+                        <w:szCs w:val="18"/>
+                    </w:rPr>
+                </w:pPr>
                 <w:proofErr w:type="spellStart"/>
                 <w:r>
                     <w:rPr>
@@ -1073,7 +1069,6 @@
                         <w:color w:val="212B46"/>
                         <w:sz w:val="18"/>
                         <w:szCs w:val="18"/>
-                        <w:keepLines/>
                     </w:rPr>
                     <w:t>
                         <xsl:value-of select="cv:description"/>
