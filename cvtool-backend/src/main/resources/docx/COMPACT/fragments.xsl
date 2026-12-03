@@ -154,7 +154,6 @@
     <!-- SKILL SECTION -->
     <xsl:template name="skill-section">
         <xsl:param name="category"/>
-        <xsl:param name="newColumn" select="false()"/>
         <xsl:variable name="skills" select="cv:skill[cv:includeInCv = 'true'][cv:category = $category]"/>
         <xsl:if test="$skills">
             <w:p w14:paraId="0FB62ACD" w14:textId="492854A2" w:rsidR="009D25AB" w:rsidRDefault="009D25AB"
@@ -165,21 +164,6 @@
                         <w:color w:val="212B46"/>
                     </w:rPr>
                 </w:pPr>
-                <w:r w:rsidRPr="00B2236D">
-                    <w:rPr>
-                        <w:rStyle w:val="A1"/>
-                        <w:b/>
-                        <w:bCs w:val="0"/>
-                        <w:color w:val="212B46"/>
-                        <w:sz w:val="14"/>
-                        <w:szCs w:val="14"/>
-                    </w:rPr>
-                    <w:br>
-                        <xsl:if test="$newColumn">
-                            <w:type w:val="column"/>
-                        </xsl:if>
-                    </w:br>
-                </w:r>
                 <w:r w:rsidRPr="009D25AB">
                     <w:rPr>
                         <w:rStyle w:val="A1"/>
@@ -197,8 +181,6 @@
                 <xsl:sort select="cv:skillLevel" data-type="number" order="descending"/>
                 <xsl:sort select="cv:description"/>
             </xsl:apply-templates>
-            <!-- Add a blank line after the last skill of this category. -->
-            <w:br/>
         </xsl:if>
     </xsl:template>
 
@@ -557,12 +539,8 @@
              w:rsidRDefault="0005344F" w:rsidP="006B453F">
             <w:pPr>
                 <w:pStyle w:val="Kop1"/>
-                <w:rPr>
-                </w:rPr>
             </w:pPr>
             <w:r w:rsidRPr="00DD51DC">
-                <w:rPr>
-                </w:rPr>
                 <w:t>
                     <xsl:apply-templates select="cv:periodBegin" mode="date-month-year"/>
                 </w:t>
@@ -623,6 +601,7 @@
                 <w:r w:rsidRPr="006B453F">
                     <w:rPr>
                         <w:rStyle w:val="Kop2Char"/>
+                        <w:spacing w:after="0"/>
                     </w:rPr>
                     <w:t>
                         <xsl:call-template name="translate">
@@ -647,6 +626,7 @@
                  w:rsidRDefault="0005344F" w:rsidP="001B37F0">
                 <w:pPr>
                     <w:pStyle w:val="Kop2"/>
+                    <w:spacing w:after="0"/>
                 </w:pPr>
                 <w:r w:rsidRPr="00DE51B1">
                     <w:t>
@@ -663,6 +643,7 @@
                  w:rsidRDefault="0005344F" w:rsidP="001B37F0">
                 <w:pPr>
                     <w:pStyle w:val="Kop2"/>
+                    <w:spacing w:after="0"/>
                 </w:pPr>
                 <w:r w:rsidRPr="00DE51B1">
                     <w:t>
@@ -679,8 +660,7 @@
                  w:rsidP="001B37F0">
                 <w:pPr>
                     <w:pStyle w:val="Kop2"/>
-                    <w:rPr>
-                    </w:rPr>
+                    <w:spacing w:after="0"/>
                 </w:pPr>
                 <w:r w:rsidRPr="001B37F0">
                     <w:rPr>
@@ -694,70 +674,71 @@
             </w:p>
             <xsl:apply-templates select="cv:keywords" mode="markdown"/>
         </xsl:if>
-        <w:p w14:paraId="61B51256" w14:textId="0587D4E3" w:rsidR="00111569" w:rsidRPr="003240E0"
-             w:rsidRDefault="00111569" w:rsidP="003240E0">
-            <w:pPr>
-                <w:spacing w:before="160"/>
-                <w:rPr>
-                    <w:b/>
-                    <w:bCs/>
-                    <w:noProof/>
-                    <w:color w:val="212B46"/>
-                    <w:szCs w:val="22"/>
-                </w:rPr>
-            </w:pPr>
-            <w:r>
-                <w:rPr>
-                    <w:noProof/>
-                </w:rPr>
-                <w:drawing>
-                    <wp:inline distT="0" distB="0" distL="0" distR="0" wp14:anchorId="04204893"
-                               wp14:editId="11878E68">
-                        <wp:extent cx="6581775" cy="0"/>
-                        <wp:effectExtent l="0" t="0" r="0" b="0"/>
-                        <wp:docPr id="1775637778" name="Straight Connector 15"/>
-                        <wp:cNvGraphicFramePr/>
-                        <a:graphic>
-                            <a:graphicData
-                                    uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
-                                <wps:wsp>
-                                    <wps:cNvCnPr/>
-                                    <wps:spPr>
-                                        <a:xfrm flipV="1">
-                                            <a:off x="0" y="0"/>
-                                            <a:ext cx="6581775" cy="0"/>
-                                        </a:xfrm>
-                                        <a:prstGeom prst="line">
-                                            <a:avLst/>
-                                        </a:prstGeom>
-                                        <a:ln w="12700">
-                                            <a:solidFill>
-                                                <a:srgbClr val="55DD94"/>
-                                            </a:solidFill>
-                                        </a:ln>
-                                    </wps:spPr>
-                                    <wps:style>
-                                        <a:lnRef idx="2">
-                                            <a:schemeClr val="accent6"/>
-                                        </a:lnRef>
-                                        <a:fillRef idx="0">
-                                            <a:schemeClr val="accent6"/>
-                                        </a:fillRef>
-                                        <a:effectRef idx="1">
-                                            <a:schemeClr val="accent6"/>
-                                        </a:effectRef>
-                                        <a:fontRef idx="minor">
-                                            <a:schemeClr val="tx1"/>
-                                        </a:fontRef>
-                                    </wps:style>
-                                    <wps:bodyPr/>
-                                </wps:wsp>
-                            </a:graphicData>
-                        </a:graphic>
-                    </wp:inline>
-                </w:drawing>
-            </w:r>
-        </w:p>
+        <xsl:if test="position() != last()">
+            <w:p w14:paraId="61B51256" w14:textId="0587D4E3" w:rsidR="00111569" w:rsidRPr="003240E0"
+                 w:rsidRDefault="00111569" w:rsidP="003240E0">
+                <w:pPr>
+                    <w:spacing w:before="160"/>
+                    <w:rPr>
+                        <w:b/>
+                        <w:bCs/>
+                        <w:noProof/>
+                        <w:color w:val="212B46"/>
+                        <w:szCs w:val="22"/>
+                    </w:rPr>
+                </w:pPr>
+                <w:r>
+                    <w:rPr>
+                        <w:noProof/>
+                    </w:rPr>
+                    <w:drawing>
+                        <wp:inline distT="0" distB="0" distL="0" distR="0" wp14:anchorId="04204893"
+                                   wp14:editId="11878E68">
+                            <wp:extent cx="6581775" cy="0"/>
+                            <wp:effectExtent l="0" t="0" r="0" b="0"/>
+                            <wp:docPr id="1775637778" name="Straight Connector 15"/>
+                            <wp:cNvGraphicFramePr/>
+                            <a:graphic>
+                                <a:graphicData uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+                                    <wps:wsp>
+                                        <wps:cNvCnPr/>
+                                        <wps:spPr>
+                                            <a:xfrm flipV="1">
+                                                <a:off x="0" y="0"/>
+                                                <a:ext cx="6581775" cy="0"/>
+                                            </a:xfrm>
+                                            <a:prstGeom prst="line">
+                                                <a:avLst/>
+                                            </a:prstGeom>
+                                            <a:ln w="12700">
+                                                <a:solidFill>
+                                                    <a:srgbClr val="55DD94"/>
+                                                </a:solidFill>
+                                            </a:ln>
+                                        </wps:spPr>
+                                        <wps:style>
+                                            <a:lnRef idx="2">
+                                                <a:schemeClr val="accent6"/>
+                                            </a:lnRef>
+                                            <a:fillRef idx="0">
+                                                <a:schemeClr val="accent6"/>
+                                            </a:fillRef>
+                                            <a:effectRef idx="1">
+                                                <a:schemeClr val="accent6"/>
+                                            </a:effectRef>
+                                            <a:fontRef idx="minor">
+                                                <a:schemeClr val="tx1"/>
+                                            </a:fontRef>
+                                        </wps:style>
+                                        <wps:bodyPr/>
+                                    </wps:wsp>
+                                </a:graphicData>
+                            </a:graphic>
+                        </wp:inline>
+                    </w:drawing>
+                </w:r>
+            </w:p>
+        </xsl:if>
     </xsl:template>
 
     <!-- EXPERIENCE OVERVIEW -->
@@ -900,7 +881,7 @@
         <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
              w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
             <w:pPr>
-                <w:spacing w:before="12pt" w:after="0"/>
+                <w:spacing w:before="6pt" w:after="0"/>
                 <w:noProof/>
                 <w:keepNext/>
             </w:pPr>
@@ -988,7 +969,7 @@
         <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
              w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
             <w:pPr>
-                <w:spacing w:before="12pt" w:after="0"/>
+                <w:spacing w:before="6pt" w:after="0"/>
                 <w:noProof/>
                 <w:keepNext/>
             </w:pPr>

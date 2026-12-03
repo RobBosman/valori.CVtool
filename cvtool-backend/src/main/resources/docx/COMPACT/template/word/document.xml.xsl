@@ -471,24 +471,49 @@
                 <w:p w14:paraId="25566C80" w14:textId="455D6E09" w:rsidR="00864867" w:rsidRPr="00A737A8"
                      w:rsidRDefault="00360E85" w:rsidP="00A737A8">
                     <w:pPr>
+                        <w:keepNext/>
+                        <w:keepLines/>
                         <w:pStyle w:val="Titel"/>
+                        <w:spacing w:after="0"/>
                     </w:pPr>
-                    <w:r w:rsidRPr="00A737A8">
+                    <w:r w:rsidR="00864867" w:rsidRPr="00A737A8">
+                        <w:rPr>
+                            <w:noProof/>
+                        </w:rPr>
+                        <w:t>
+                            <xsl:call-template name="translate">
+                                <xsl:with-param name="text" select="'Persoonlijk profiel'"/>
+                            </xsl:call-template>
+                        </w:t>
+                    </w:r>
+                </w:p>
+                <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
+                     w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
+                    <w:pPr>
+                        <w:keepNext/>
+                        <w:keepLines/>
+                        <w:spacing w:after="0"/>
+                        <w:rPr>
+                            <w:sz w:val="12"/>
+                            <w:szCs w:val="12"/>
+                        </w:rPr>
+                    </w:pPr>
+                    <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
                         <w:drawing>
                             <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
-                                       relativeHeight="251689984" behindDoc="0" locked="0" layoutInCell="1"
-                                       allowOverlap="1" wp14:anchorId="14EB766D" wp14:editId="45823236">
+                                       relativeHeight="251653120" behindDoc="0" locked="0" layoutInCell="1"
+                                       allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5CBD62C0">
                                 <wp:simplePos x="0" y="0"/>
-                                <wp:positionH relativeFrom="column">
-                                    <wp:posOffset>3175</wp:posOffset>
+                                <wp:positionH relativeFrom="margin">
+                                    <wp:align>left</wp:align>
                                 </wp:positionH>
-                                <wp:positionV relativeFrom="paragraph">
-                                    <wp:posOffset>350838</wp:posOffset>
+                                <wp:positionV relativeFrom="line">
+                                    <wp:posOffset>46966</wp:posOffset>
                                 </wp:positionV>
                                 <wp:extent cx="1254125" cy="0"/>
                                 <wp:effectExtent l="0" t="0" r="0" b="0"/>
                                 <wp:wrapNone/>
-                                <wp:docPr id="1110567552" name="Straight Connector 15"/>
+                                <wp:docPr id="138835206" name="Straight Connector 15"/>
                                 <wp:cNvGraphicFramePr/>
                                 <a:graphic>
                                     <a:graphicData
@@ -536,52 +561,54 @@
                             </wp:anchor>
                         </w:drawing>
                     </w:r>
-                    <w:r w:rsidR="00864867" w:rsidRPr="00A737A8">
+                </w:p>
+                <xsl:apply-templates select="$profile" mode="markdown"/>
+                <w:p w14:paraId="1F7BA53C" w14:textId="2B43A84A" w:rsidR="001179DC" w:rsidRPr="00360E85"
+                     w:rsidRDefault="00360E85" w:rsidP="001B37F0">
+                    <w:pPr>
+                        <w:keepNext/>
+                        <w:keepLines/>
+                        <w:pStyle w:val="Titel"/>
+                        <w:spacing w:after="0"/>
+                    </w:pPr>
+                    <w:r w:rsidR="00147469" w:rsidRPr="00360E85">
                         <w:rPr>
                             <w:noProof/>
                         </w:rPr>
                         <w:t>
                             <xsl:call-template name="translate">
-                                <xsl:with-param name="text" select="'Persoonlijk profiel'"/>
+                                <xsl:with-param name="text" select="'Kerncompetenties / skills'"/>
                             </xsl:call-template>
                         </w:t>
                     </w:r>
                 </w:p>
-                <xsl:apply-templates select="$profile" mode="markdown"/>
-                <w:p w14:paraId="3EAB9422" w14:textId="77777777" w:rsidR="00842B42" w:rsidRPr="003240E0"
-                     w:rsidRDefault="00842B42" w:rsidP="00864867">
+                <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
+                     w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
                     <w:pPr>
-                        <w:pStyle w:val="BasicParagraph"/>
-                        <w:suppressAutoHyphens/>
+                        <w:keepNext/>
+                        <w:keepLines/>
+                        <w:spacing w:after="0"/>
                         <w:rPr>
-                            <w:rFonts w:ascii="Plus Jakarta Sans" w:hAnsi="Plus Jakarta Sans" w:cs="Plus Jakarta Sans"/>
-                            <w:color w:val="212B46"/>
-                            <w:sz w:val="18"/>
-                            <w:szCs w:val="18"/>
+                            <w:sz w:val="12"/>
+                            <w:szCs w:val="12"/>
                         </w:rPr>
                     </w:pPr>
-                </w:p>
-                <w:p w14:paraId="1F7BA53C" w14:textId="2B43A84A" w:rsidR="001179DC" w:rsidRPr="00360E85"
-                     w:rsidRDefault="00360E85" w:rsidP="001B37F0">
-                    <w:pPr>
-                        <w:pStyle w:val="Titel"/>
-                    </w:pPr>
-                    <w:r w:rsidRPr="00360E85">
+                    <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
                         <w:drawing>
                             <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
-                                       relativeHeight="251687936" behindDoc="0" locked="0" layoutInCell="1"
-                                       allowOverlap="1" wp14:anchorId="1358AD40" wp14:editId="6EBD8DF0">
+                                       relativeHeight="251653120" behindDoc="0" locked="0" layoutInCell="1"
+                                       allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5CBD62C0">
                                 <wp:simplePos x="0" y="0"/>
-                                <wp:positionH relativeFrom="column">
-                                    <wp:posOffset>3175</wp:posOffset>
+                                <wp:positionH relativeFrom="margin">
+                                    <wp:align>left</wp:align>
                                 </wp:positionH>
-                                <wp:positionV relativeFrom="paragraph">
-                                    <wp:posOffset>394653</wp:posOffset>
+                                <wp:positionV relativeFrom="line">
+                                    <wp:posOffset>46966</wp:posOffset>
                                 </wp:positionV>
                                 <wp:extent cx="1743710" cy="0"/>
                                 <wp:effectExtent l="0" t="0" r="0" b="0"/>
                                 <wp:wrapNone/>
-                                <wp:docPr id="901486949" name="Straight Connector 15"/>
+                                <wp:docPr id="138835206" name="Straight Connector 15"/>
                                 <wp:cNvGraphicFramePr/>
                                 <a:graphic>
                                     <a:graphicData
@@ -629,24 +656,12 @@
                             </wp:anchor>
                         </w:drawing>
                     </w:r>
-                    <w:r w:rsidR="00147469" w:rsidRPr="00360E85">
-                        <w:rPr>
-                            <w:noProof/>
-                        </w:rPr>
-                        <w:t>
-                            <xsl:call-template name="translate">
-                                <xsl:with-param name="text" select="'Kerncompetenties / skills'"/>
-                            </xsl:call-template>
-                        </w:t>
-                    </w:r>
                 </w:p>
                 <w:p w14:paraId="4156C37B" w14:textId="77777777" w:rsidR="001179DC" w:rsidRDefault="001179DC"
                      w:rsidP="001179DC">
                     <w:pPr>
                         <w:pStyle w:val="Titel1"/>
                         <w:spacing w:after="480"/>
-                        <w:rPr>
-                        </w:rPr>
                         <w:sectPr w:rsidR="001179DC" w:rsidSect="00BE578C">
                             <w:headerReference w:type="default" r:id="rId13"/>
                             <w:footerReference w:type="default" r:id="rId14"/>
@@ -654,14 +669,24 @@
                             <w:type w:val="continuous"/>
                             <w:pgSz w:w="11906" w:h="16838"/>
                             <w:pgMar w:top="1440" w:right="566" w:bottom="1134" w:left="731" w:header="709"
-                                     w:footer="284"
-                                     w:gutter="0"/>
+                                     w:footer="284" w:gutter="0"/>
                             <w:cols w:space="349"/>
                             <w:docGrid w:linePitch="360"/>
                         </w:sectPr>
                     </w:pPr>
                 </w:p>
-
+                <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
+                     w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
+                    <w:pPr>
+                        <w:keepNext/>
+                        <w:keepLines/>
+                        <w:spacing w:after="0"/>
+                        <w:rPr>
+                            <w:sz w:val="1"/>
+                            <w:szCs w:val="1"/>
+                        </w:rPr>
+                    </w:pPr>
+                </w:p>
                 <xsl:call-template name="skill-section">
                     <xsl:with-param name="category">BRANCHES</xsl:with-param>
                 </xsl:call-template>
@@ -671,10 +696,8 @@
                 <xsl:call-template name="skill-section">
                     <xsl:with-param name="category">DATABASES</xsl:with-param>
                 </xsl:call-template>
-
                 <xsl:call-template name="skill-section">
                     <xsl:with-param name="category">LANGUAGES</xsl:with-param>
-                    <xsl:with-param name="newColumn" select="true()"/>
                 </xsl:call-template>
                 <xsl:call-template name="skill-section">
                     <xsl:with-param name="category">PROGRAMMING</xsl:with-param>
@@ -685,32 +708,12 @@
                 <xsl:call-template name="skill-section">
                     <xsl:with-param name="category">OS_NETWORKS</xsl:with-param>
                 </xsl:call-template>
-
                 <xsl:call-template name="skill-section">
                     <xsl:with-param name="category">APPLICATIONS</xsl:with-param>
-                    <xsl:with-param name="newColumn" select="true()"/>
                 </xsl:call-template>
                 <xsl:call-template name="skill-section">
                     <xsl:with-param name="category">TOOLS</xsl:with-param>
                 </xsl:call-template>
-
-                <w:p w14:paraId="246F9448" w14:textId="77777777" w:rsidR="001179DC" w:rsidRPr="001179DC"
-                     w:rsidRDefault="001179DC" w:rsidP="001179DC">
-                    <w:pPr>
-                        <w:pStyle w:val="Niveau"/>
-                        <w:keepNext/>
-                        <w:keepLines/>
-                        <w:tabs>
-                            <w:tab w:val="clear" w:pos="2694"/>
-                            <w:tab w:val="right" w:pos="3261"/>
-                        </w:tabs>
-                        <w:rPr>
-                            <w:rStyle w:val="Cerios-niveau"/>
-                            <w:noProof/>
-                            <w:color w:val="212B46"/>
-                        </w:rPr>
-                    </w:pPr>
-                </w:p>
                 <w:p w14:paraId="4DCBEE4D" w14:textId="2675E447" w:rsidR="001179DC" w:rsidRPr="001179DC"
                      w:rsidRDefault="001179DC" w:rsidP="001179DC">
                     <w:pPr>
@@ -739,24 +742,49 @@
                     <w:p w14:paraId="453CA93E" w14:textId="1DBC2046" w:rsidR="00360E85" w:rsidRPr="00360E85"
                          w:rsidRDefault="00360E85" w:rsidP="001B37F0">
                         <w:pPr>
+                            <w:keepNext/>
+                            <w:keepLines/>
                             <w:pStyle w:val="Titel"/>
+                            <w:spacing w:after="0"/>
                         </w:pPr>
-                        <w:r w:rsidRPr="005815D4">
+                        <w:r w:rsidR="00604B30" w:rsidRPr="005815D4">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>
+                                <xsl:call-template name="translate">
+                                    <xsl:with-param name="text" select="'Opleidingen &amp; trainingen'"/>
+                                </xsl:call-template>
+                            </w:t>
+                        </w:r>
+                    </w:p>
+                    <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
+                         w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
+                        <w:pPr>
+                            <w:keepNext/>
+                            <w:keepLines/>
+                            <w:spacing w:after="0"/>
+                            <w:rPr>
+                                <w:sz w:val="12"/>
+                                <w:szCs w:val="12"/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
                             <w:drawing>
                                 <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
-                                           relativeHeight="251666432" behindDoc="0" locked="0" layoutInCell="1"
-                                           allowOverlap="1" wp14:anchorId="2227511B" wp14:editId="58C099AE">
+                                           relativeHeight="251653120" behindDoc="0" locked="0" layoutInCell="1"
+                                           allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5CBD62C0">
                                     <wp:simplePos x="0" y="0"/>
-                                    <wp:positionH relativeFrom="column">
-                                        <wp:posOffset>3175</wp:posOffset>
+                                    <wp:positionH relativeFrom="margin">
+                                        <wp:align>left</wp:align>
                                     </wp:positionH>
-                                    <wp:positionV relativeFrom="paragraph">
-                                        <wp:posOffset>390208</wp:posOffset>
+                                    <wp:positionV relativeFrom="line">
+                                        <wp:posOffset>46966</wp:posOffset>
                                     </wp:positionV>
                                     <wp:extent cx="1732915" cy="0"/>
                                     <wp:effectExtent l="0" t="0" r="0" b="0"/>
                                     <wp:wrapNone/>
-                                    <wp:docPr id="1713514813" name="Straight Connector 15"/>
+                                    <wp:docPr id="138835206" name="Straight Connector 15"/>
                                     <wp:cNvGraphicFramePr/>
                                     <a:graphic>
                                         <a:graphicData
@@ -803,17 +831,6 @@
                                     </wp14:sizeRelV>
                                 </wp:anchor>
                             </w:drawing>
-                        </w:r>
-                        <w:r w:rsidR="00604B30" w:rsidRPr="005815D4">
-                            <w:rPr>
-                                <w:noProof/>
-                            </w:rPr>
-                            <w:t>
-                                <xsl:call-template name="translate">
-                                    <xsl:with-param name="text" select="'Opleidingen &amp; trainingen'"/>
-                                </xsl:call-template>
-                            </w:t>
-                            <w:br/>
                         </w:r>
                     </w:p>
                     <w:tbl>
@@ -889,6 +906,8 @@
                                         <w:proofErr w:type="spellStart"/>
                                         <w:r w:rsidRPr="00D51FD7">
                                             <w:rPr>
+                                                <w:keepNext/>
+                                                <w:keepLines/>
                                                 <w:rStyle w:val="A1"/>
                                                 <w:noProof/>
                                             </w:rPr>
@@ -910,6 +929,8 @@
                                          w:rsidRDefault="001405E4" w:rsidP="001405E4">
                                         <w:r w:rsidRPr="00D51FD7">
                                             <w:rPr>
+                                                <w:keepNext/>
+                                                <w:keepLines/>
                                                 <w:rStyle w:val="A1"/>
                                                 <w:noProof/>
                                             </w:rPr>
@@ -930,6 +951,8 @@
                                          w:rsidRDefault="001405E4" w:rsidP="001405E4">
                                         <w:r w:rsidRPr="00D51FD7">
                                             <w:rPr>
+                                                <w:keepNext/>
+                                                <w:keepLines/>
                                                 <w:rStyle w:val="A1"/>
                                                 <w:noProof/>
                                             </w:rPr>
@@ -1044,6 +1067,8 @@
                                          w:rsidRPr="00D51FD7"
                                          w:rsidRDefault="001405E4" w:rsidP="001405E4">
                                         <w:pPr>
+                                            <w:keepNext/>
+                                            <w:keepLines/>
                                             <w:pStyle w:val="Pa0"/>
                                         </w:pPr>
                                         <w:r w:rsidRPr="00D51FD7">
@@ -1068,6 +1093,8 @@
                                          w:rsidRPr="00D51FD7"
                                          w:rsidRDefault="001405E4" w:rsidP="001405E4">
                                         <w:pPr>
+                                            <w:keepNext/>
+                                            <w:keepLines/>
                                             <w:pStyle w:val="Pa0"/>
                                         </w:pPr>
                                         <w:r>
@@ -1093,6 +1120,8 @@
                                          w:rsidRDefault="001405E4" w:rsidP="001405E4">
                                         <w:r w:rsidRPr="00D51FD7">
                                             <w:rPr>
+                                                <w:keepNext/>
+                                                <w:keepLines/>
                                                 <w:rStyle w:val="A1"/>
                                                 <w:noProof/>
                                             </w:rPr>
@@ -1113,6 +1142,8 @@
                                          w:rsidRDefault="001405E4" w:rsidP="001405E4">
                                         <w:r>
                                             <w:rPr>
+                                                <w:keepNext/>
+                                                <w:keepLines/>
                                                 <w:rStyle w:val="A1"/>
                                                 <w:noProof/>
                                             </w:rPr>
@@ -1131,43 +1162,54 @@
                             </xsl:apply-templates>
                         </xsl:if>
                     </w:tbl>
-                    <w:p w14:paraId="04642852" w14:textId="1BE340C2" w:rsidR="0005344F" w:rsidRDefault="0005344F">
-                        <w:pPr>
-                            <w:rPr>
-                                <w:rFonts w:cs="Plus Jakarta Sans"/>
-                                <w:b/>
-                                <w:bCs/>
-                                <w:color w:val="212B46"/>
-                                <w:kern w:val="0"/>
-                                <w:sz w:val="26"/>
-                                <w:szCs w:val="26"/>
-                                <w:u w:color="55DD94"/>
-                            </w:rPr>
-                        </w:pPr>
-                    </w:p>
                 </xsl:if>
                 <xsl:if test="$experiences">
                     <w:p w14:paraId="6B615F0F" w14:textId="5AF83B59" w:rsidR="00CC7FCE" w:rsidRPr="00360E85"
                          w:rsidRDefault="00E71171" w:rsidP="001B37F0">
                         <w:pPr>
+                            <w:keepNext/>
+                            <w:keepLines/>
                             <w:pStyle w:val="Titel"/>
+                            <w:spacing w:after="0"/>
                         </w:pPr>
-                        <w:r w:rsidRPr="00360E85">
+                        <w:r w:rsidR="0086025D" w:rsidRPr="00360E85">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>
+                                <xsl:call-template name="translate">
+                                    <xsl:with-param name="text" select="'Werkervaring'"/>
+                                </xsl:call-template>
+                            </w:t>
+                        </w:r>
+                    </w:p>
+                    <w:p w14:paraId="0D91D09B" w14:textId="63EF512F" w:rsidR="00222CB1" w:rsidRPr="00DD51DC"
+                         w:rsidRDefault="001B37F0" w:rsidP="001B37F0">
+                        <w:pPr>
+                            <w:keepNext/>
+                            <w:keepLines/>
+                            <w:spacing w:after="0"/>
+                            <w:rPr>
+                                <w:sz w:val="12"/>
+                                <w:szCs w:val="12"/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
                             <w:drawing>
                                 <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
-                                           relativeHeight="251665408" behindDoc="0" locked="0" layoutInCell="1"
-                                           allowOverlap="1" wp14:anchorId="2227511B" wp14:editId="3F1E98CF">
+                                           relativeHeight="251656192" behindDoc="0" locked="0" layoutInCell="1"
+                                           allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="6776464C">
                                     <wp:simplePos x="0" y="0"/>
-                                    <wp:positionH relativeFrom="column">
-                                        <wp:posOffset>3175</wp:posOffset>
+                                    <wp:positionH relativeFrom="margin">
+                                        <wp:posOffset>-1048</wp:posOffset>
                                     </wp:positionH>
                                     <wp:positionV relativeFrom="paragraph">
-                                        <wp:posOffset>294323</wp:posOffset>
+                                        <wp:posOffset>57042</wp:posOffset>
                                     </wp:positionV>
                                     <wp:extent cx="946297" cy="0"/>
                                     <wp:effectExtent l="0" t="0" r="0" b="0"/>
                                     <wp:wrapNone/>
-                                    <wp:docPr id="379591539" name="Straight Connector 15"/>
+                                    <wp:docPr id="1339676627" name="Straight Connector 15"/>
                                     <wp:cNvGraphicFramePr/>
                                     <a:graphic>
                                         <a:graphicData
@@ -1215,16 +1257,6 @@
                                 </wp:anchor>
                             </w:drawing>
                         </w:r>
-                        <w:r w:rsidR="0086025D" w:rsidRPr="00360E85">
-                            <w:rPr>
-                                <w:noProof/>
-                            </w:rPr>
-                            <w:t>
-                                <xsl:call-template name="translate">
-                                    <xsl:with-param name="text" select="'Werkervaring'"/>
-                                </xsl:call-template>
-                            </w:t>
-                        </w:r>
                     </w:p>
                     <xsl:apply-templates select="$experiences">
                         <xsl:sort select="cv:sortIndex" data-type="number"/>
@@ -1234,24 +1266,46 @@
                     <w:p w14:paraId="76CE181D" w14:textId="5ED47678" w:rsidR="00CC7FCE" w:rsidRPr="00926161"
                          w:rsidRDefault="00222CB1" w:rsidP="001B37F0">
                         <w:pPr>
+                            <w:keepNext/>
+                            <w:keepLines/>
                             <w:pStyle w:val="Titel"/>
+                            <w:spacing w:after="0"/>
                         </w:pPr>
-                        <w:r>
+                        <w:r w:rsidR="00065B83">
+                            <w:t>
+                                <xsl:call-template name="translate">
+                                    <xsl:with-param name="text" select="'Overige werkervaring'"/>
+                                </xsl:call-template>
+                            </w:t>
+                        </w:r>
+                    </w:p>
+                    <w:p w14:paraId="0D91D09B" w14:textId="63EF512F" w:rsidR="00222CB1" w:rsidRPr="00DD51DC"
+                         w:rsidRDefault="001B37F0" w:rsidP="001B37F0">
+                        <w:pPr>
+                            <w:keepNext/>
+                            <w:keepLines/>
+                            <w:spacing w:after="0"/>
+                            <w:rPr>
+                                <w:sz w:val="12"/>
+                                <w:szCs w:val="12"/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
                             <w:drawing>
                                 <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
-                                           relativeHeight="251667456" behindDoc="0" locked="0" layoutInCell="1"
-                                           allowOverlap="1" wp14:anchorId="7C97E47F" wp14:editId="6DF9CD70">
+                                           relativeHeight="251661312" behindDoc="0" locked="0" layoutInCell="1"
+                                           allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5A19E241">
                                     <wp:simplePos x="0" y="0"/>
-                                    <wp:positionH relativeFrom="column">
-                                        <wp:posOffset>3175</wp:posOffset>
+                                    <wp:positionH relativeFrom="margin">
+                                        <wp:align>left</wp:align>
                                     </wp:positionH>
                                     <wp:positionV relativeFrom="paragraph">
-                                        <wp:posOffset>290513</wp:posOffset>
+                                        <wp:posOffset>50165</wp:posOffset>
                                     </wp:positionV>
                                     <wp:extent cx="1509823" cy="0"/>
                                     <wp:effectExtent l="0" t="0" r="0" b="0"/>
                                     <wp:wrapNone/>
-                                    <wp:docPr id="1026858852" name="Straight Connector 15"/>
+                                    <wp:docPr id="1376504298" name="Straight Connector 15"/>
                                     <wp:cNvGraphicFramePr/>
                                     <a:graphic>
                                         <a:graphicData
@@ -1299,13 +1353,6 @@
                                 </wp:anchor>
                             </w:drawing>
                         </w:r>
-                        <w:r w:rsidR="00065B83">
-                            <w:t>
-                                <xsl:call-template name="translate">
-                                    <xsl:with-param name="text" select="'Overige werkervaring'"/>
-                                </xsl:call-template>
-                            </w:t>
-                        </w:r>
                     </w:p>
                     <w:tbl>
                         <w:tblPr>
@@ -1320,8 +1367,8 @@
                                 <w:insideV w:val="none" w:sz="0" w:space="0" w:color="auto"/>
                             </w:tblBorders>
                             <w:tblCellMar>
-                                <w:top w:w="142" w:type="dxa"/>
-                                <w:bottom w:w="142" w:type="dxa"/>
+                                <w:top w:w="57" w:type="dxa"/>
+                                <w:bottom w:w="57" w:type="dxa"/>
                             </w:tblCellMar>
                             <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
                                        w:noHBand="0" w:noVBand="1"/>
@@ -1439,71 +1486,11 @@
                     <w:p w14:paraId="0D91D09B" w14:textId="63EF512F" w:rsidR="00222CB1" w:rsidRPr="00DD51DC"
                          w:rsidRDefault="001B37F0" w:rsidP="001B37F0">
                         <w:pPr>
+                            <w:keepNext/>
+                            <w:keepLines/>
                             <w:pStyle w:val="Titel"/>
+                            <w:spacing w:after="0"/>
                         </w:pPr>
-                        <w:r w:rsidRPr="00046F7D">
-                            <w:drawing>
-                                <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
-                                           relativeHeight="251692032" behindDoc="0" locked="0" layoutInCell="1"
-                                           allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5B1FF0D4">
-                                    <wp:simplePos x="0" y="0"/>
-                                    <wp:positionH relativeFrom="column">
-                                        <wp:posOffset>3175</wp:posOffset>
-                                    </wp:positionH>
-                                    <wp:positionV relativeFrom="paragraph">
-                                        <wp:posOffset>295593</wp:posOffset>
-                                    </wp:positionV>
-                                    <wp:extent cx="701675" cy="0"/>
-                                    <wp:effectExtent l="0" t="0" r="0" b="0"/>
-                                    <wp:wrapNone/>
-                                    <wp:docPr id="1376504298" name="Straight Connector 15"/>
-                                    <wp:cNvGraphicFramePr/>
-                                    <a:graphic>
-                                        <a:graphicData
-                                                uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
-                                            <wps:wsp>
-                                                <wps:cNvCnPr/>
-                                                <wps:spPr>
-                                                    <a:xfrm flipV="1">
-                                                        <a:off x="0" y="0"/>
-                                                        <a:ext cx="701675" cy="0"/>
-                                                    </a:xfrm>
-                                                    <a:prstGeom prst="line">
-                                                        <a:avLst/>
-                                                    </a:prstGeom>
-                                                    <a:ln>
-                                                        <a:solidFill>
-                                                            <a:srgbClr val="55DD94"/>
-                                                        </a:solidFill>
-                                                    </a:ln>
-                                                </wps:spPr>
-                                                <wps:style>
-                                                    <a:lnRef idx="2">
-                                                        <a:schemeClr val="accent6"/>
-                                                    </a:lnRef>
-                                                    <a:fillRef idx="0">
-                                                        <a:schemeClr val="accent6"/>
-                                                    </a:fillRef>
-                                                    <a:effectRef idx="1">
-                                                        <a:schemeClr val="accent6"/>
-                                                    </a:effectRef>
-                                                    <a:fontRef idx="minor">
-                                                        <a:schemeClr val="tx1"/>
-                                                    </a:fontRef>
-                                                </wps:style>
-                                                <wps:bodyPr/>
-                                            </wps:wsp>
-                                        </a:graphicData>
-                                    </a:graphic>
-                                    <wp14:sizeRelH relativeFrom="margin">
-                                        <wp14:pctWidth>0</wp14:pctWidth>
-                                    </wp14:sizeRelH>
-                                    <wp14:sizeRelV relativeFrom="margin">
-                                        <wp14:pctHeight>0</wp14:pctHeight>
-                                    </wp14:sizeRelV>
-                                </wp:anchor>
-                            </w:drawing>
-                        </w:r>
                         <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
                             <w:rPr>
                                 <w:noProof/>
@@ -1515,28 +1502,31 @@
                             </w:t>
                         </w:r>
                     </w:p>
-                    <xsl:apply-templates select="$publications"/>
-                </xsl:if>
-                <xsl:if test="$references">
                     <w:p w14:paraId="0D91D09B" w14:textId="63EF512F" w:rsidR="00222CB1" w:rsidRPr="00DD51DC"
                          w:rsidRDefault="001B37F0" w:rsidP="001B37F0">
                         <w:pPr>
-                            <w:pStyle w:val="Titel"/>
+                            <w:keepNext/>
+                            <w:keepLines/>
+                            <w:spacing w:after="0"/>
+                            <w:rPr>
+                                <w:sz w:val="12"/>
+                                <w:szCs w:val="12"/>
+                            </w:rPr>
                         </w:pPr>
-                        <w:r w:rsidRPr="00046F7D">
+                        <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
                             <w:drawing>
                                 <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
-                                           relativeHeight="251692032" behindDoc="0" locked="0" layoutInCell="1"
-                                           allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5B1FF0D4">
+                                           relativeHeight="251661312" behindDoc="0" locked="0" layoutInCell="1"
+                                           allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5A19E241">
                                     <wp:simplePos x="0" y="0"/>
-                                    <wp:positionH relativeFrom="column">
-                                        <wp:posOffset>3175</wp:posOffset>
+                                    <wp:positionH relativeFrom="margin">
+                                        <wp:align>left</wp:align>
                                     </wp:positionH>
                                     <wp:positionV relativeFrom="paragraph">
-                                        <wp:posOffset>295593</wp:posOffset>
+                                        <wp:posOffset>50165</wp:posOffset>
                                     </wp:positionV>
-                                    <wp:extent cx="701675" cy="0"/>
-                                    <wp:effectExtent l="0" t="0" r="0" b="0"/>
+                                    <wp:extent cx="730332" cy="5938"/>
+                                    <wp:effectExtent l="0" t="0" r="31750" b="32385"/>
                                     <wp:wrapNone/>
                                     <wp:docPr id="1376504298" name="Straight Connector 15"/>
                                     <wp:cNvGraphicFramePr/>
@@ -1548,7 +1538,7 @@
                                                 <wps:spPr>
                                                     <a:xfrm flipV="1">
                                                         <a:off x="0" y="0"/>
-                                                        <a:ext cx="701675" cy="0"/>
+                                                        <a:ext cx="730332" cy="5938"/>
                                                     </a:xfrm>
                                                     <a:prstGeom prst="line">
                                                         <a:avLst/>
@@ -1586,6 +1576,18 @@
                                 </wp:anchor>
                             </w:drawing>
                         </w:r>
+                    </w:p>
+                    <xsl:apply-templates select="$publications"/>
+                </xsl:if>
+                <xsl:if test="$references">
+                    <w:p w14:paraId="0D91D09B" w14:textId="63EF512F" w:rsidR="00222CB1" w:rsidRPr="00DD51DC"
+                         w:rsidRDefault="001B37F0" w:rsidP="001B37F0">
+                        <w:pPr>
+                            <w:keepNext/>
+                            <w:keepLines/>
+                            <w:pStyle w:val="Titel"/>
+                            <w:spacing w:after="0"/>
+                        </w:pPr>
                         <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
                             <w:rPr>
                                 <w:noProof/>
@@ -1597,30 +1599,33 @@
                             </w:t>
                         </w:r>
                     </w:p>
-                    <xsl:apply-templates select="$references"/>
-                </xsl:if>
-                <xsl:if test="$characteristics/cv:interests">
                     <w:p w14:paraId="0D91D09B" w14:textId="63EF512F" w:rsidR="00222CB1" w:rsidRPr="00DD51DC"
                          w:rsidRDefault="001B37F0" w:rsidP="001B37F0">
                         <w:pPr>
-                            <w:pStyle w:val="Titel"/>
+                            <w:keepNext/>
+                            <w:keepLines/>
+                            <w:spacing w:after="0"/>
+                            <w:rPr>
+                                <w:sz w:val="12"/>
+                                <w:szCs w:val="12"/>
+                            </w:rPr>
                         </w:pPr>
-                        <w:r w:rsidRPr="00046F7D">
+                        <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
                             <w:drawing>
                                 <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
-                                           relativeHeight="251692032" behindDoc="0" locked="0" layoutInCell="1"
-                                           allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5B1FF0D4">
+                                           relativeHeight="251656192" behindDoc="0" locked="0" layoutInCell="1"
+                                           allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="6776464C">
                                     <wp:simplePos x="0" y="0"/>
-                                    <wp:positionH relativeFrom="column">
-                                        <wp:posOffset>3175</wp:posOffset>
+                                    <wp:positionH relativeFrom="margin">
+                                        <wp:posOffset>-1048</wp:posOffset>
                                     </wp:positionH>
                                     <wp:positionV relativeFrom="paragraph">
-                                        <wp:posOffset>295593</wp:posOffset>
+                                        <wp:posOffset>57042</wp:posOffset>
                                     </wp:positionV>
-                                    <wp:extent cx="701675" cy="0"/>
+                                    <wp:extent cx="783771" cy="0"/>
                                     <wp:effectExtent l="0" t="0" r="0" b="0"/>
                                     <wp:wrapNone/>
-                                    <wp:docPr id="1376504298" name="Straight Connector 15"/>
+                                    <wp:docPr id="1339676627" name="Straight Connector 15"/>
                                     <wp:cNvGraphicFramePr/>
                                     <a:graphic>
                                         <a:graphicData
@@ -1630,7 +1635,7 @@
                                                 <wps:spPr>
                                                     <a:xfrm flipV="1">
                                                         <a:off x="0" y="0"/>
-                                                        <a:ext cx="701675" cy="0"/>
+                                                        <a:ext cx="783771" cy="0"/>
                                                     </a:xfrm>
                                                     <a:prstGeom prst="line">
                                                         <a:avLst/>
@@ -1668,6 +1673,18 @@
                                 </wp:anchor>
                             </w:drawing>
                         </w:r>
+                    </w:p>
+                    <xsl:apply-templates select="$references"/>
+                </xsl:if>
+                <xsl:if test="$characteristics/cv:interests">
+                    <w:p w14:paraId="0D91D09B" w14:textId="63EF512F" w:rsidR="00222CB1" w:rsidRPr="00DD51DC"
+                         w:rsidRDefault="001B37F0" w:rsidP="001B37F0">
+                        <w:pPr>
+                            <w:keepNext/>
+                            <w:keepLines/>
+                            <w:pStyle w:val="Titel"/>
+                            <w:spacing w:after="0"/>
+                        </w:pPr>
                         <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
                             <w:rPr>
                                 <w:noProof/>
@@ -1682,8 +1699,80 @@
                     <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
                          w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
                         <w:pPr>
-                            <w:spacing w:before="240"/>
+                            <w:keepNext/>
+                            <w:keepLines/>
+                            <w:spacing w:after="0"/>
+                            <w:rPr>
+                                <w:sz w:val="12"/>
+                                <w:szCs w:val="12"/>
+                            </w:rPr>
                         </w:pPr>
+                        <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
+                            <w:drawing>
+                                <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
+                                           relativeHeight="251653120" behindDoc="0" locked="0" layoutInCell="1"
+                                           allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5CBD62C0">
+                                    <wp:simplePos x="0" y="0"/>
+                                    <wp:positionH relativeFrom="margin">
+                                        <wp:align>left</wp:align>
+                                    </wp:positionH>
+                                    <wp:positionV relativeFrom="line">
+                                        <wp:posOffset>46966</wp:posOffset>
+                                    </wp:positionV>
+                                    <wp:extent cx="702000" cy="0"/>
+                                    <wp:effectExtent l="0" t="0" r="0" b="0"/>
+                                    <wp:wrapNone/>
+                                    <wp:docPr id="138835206" name="Straight Connector 15"/>
+                                    <wp:cNvGraphicFramePr/>
+                                    <a:graphic>
+                                        <a:graphicData
+                                                uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+                                            <wps:wsp>
+                                                <wps:cNvCnPr/>
+                                                <wps:spPr>
+                                                    <a:xfrm flipV="1">
+                                                        <a:off x="0" y="0"/>
+                                                        <a:ext cx="702000" cy="0"/>
+                                                    </a:xfrm>
+                                                    <a:prstGeom prst="line">
+                                                        <a:avLst/>
+                                                    </a:prstGeom>
+                                                    <a:ln>
+                                                        <a:solidFill>
+                                                            <a:srgbClr val="55DD94"/>
+                                                        </a:solidFill>
+                                                    </a:ln>
+                                                </wps:spPr>
+                                                <wps:style>
+                                                    <a:lnRef idx="2">
+                                                        <a:schemeClr val="accent6"/>
+                                                    </a:lnRef>
+                                                    <a:fillRef idx="0">
+                                                        <a:schemeClr val="accent6"/>
+                                                    </a:fillRef>
+                                                    <a:effectRef idx="1">
+                                                        <a:schemeClr val="accent6"/>
+                                                    </a:effectRef>
+                                                    <a:fontRef idx="minor">
+                                                        <a:schemeClr val="tx1"/>
+                                                    </a:fontRef>
+                                                </wps:style>
+                                                <wps:bodyPr/>
+                                            </wps:wsp>
+                                        </a:graphicData>
+                                    </a:graphic>
+                                    <wp14:sizeRelH relativeFrom="margin">
+                                        <wp14:pctWidth>0</wp14:pctWidth>
+                                    </wp14:sizeRelH>
+                                    <wp14:sizeRelV relativeFrom="margin">
+                                        <wp14:pctHeight>0</wp14:pctHeight>
+                                    </wp14:sizeRelV>
+                                </wp:anchor>
+                            </w:drawing>
+                        </w:r>
+                    </w:p>
+                    <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
+                         w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
                         <w:r w:rsidRPr="00046F7D">
                             <w:rPr>
                                 <w:sz w:val="18"/>
