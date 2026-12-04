@@ -18,6 +18,8 @@
             </Relationship>
             <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
                           Target="media/background-footer.png"/>
+            <Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+                          Target="media/cerios-symbol.png"/>
         </Relationships>
     </xsl:template>
 

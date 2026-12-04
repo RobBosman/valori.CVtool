@@ -12,7 +12,10 @@
     <xsl:template match="/cv:root">
         <xsl:variable name="contactPersonName" select="cv:businessUnit/cv:contactName"/>
 
-        <w:ftr xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        <w:ftr xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
+               xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main"
+               xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"
+               xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
                xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
                xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing"
                xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
@@ -59,13 +62,13 @@
                             <wp:extent cx="7549767" cy="480060"/>
                             <wp:effectExtent l="0" t="0" r="0" b="0"/>
                             <wp:wrapNone/>
-                            <wp:docPr id="524518251" name="Afbeelding 1"/>
+                            <wp:docPr id="524518251" name="background"/>
                             <wp:cNvGraphicFramePr>
-                                <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"/>
+                                <a:graphicFrameLocks/>
                             </wp:cNvGraphicFramePr>
-                            <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                            <a:graphic>
                                 <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
-                                    <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                                    <pic:pic>
                                         <pic:nvPicPr>
                                             <pic:cNvPr id="1929547860" name=""/>
                                             <pic:cNvPicPr preferRelativeResize="0"/>
@@ -78,9 +81,7 @@
                                                             <xsl:value-of
                                                                     select="'{28A0092B-C50C-407E-A947-70E740481C1C}'"/>
                                                         </xsl:attribute>
-                                                        <a14:useLocalDpi
-                                                                xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main"
-                                                                val="0"/>
+                                                        <a14:useLocalDpi val="0"/>
                                                     </a:ext>
                                                 </a:extLst>
                                             </a:blip>
@@ -92,6 +93,77 @@
                                             <a:xfrm>
                                                 <a:off x="0" y="0"/>
                                                 <a:ext cx="7549767" cy="480060"/>
+                                            </a:xfrm>
+                                            <a:prstGeom prst="rect">
+                                                <a:avLst/>
+                                            </a:prstGeom>
+                                        </pic:spPr>
+                                    </pic:pic>
+                                </a:graphicData>
+                            </a:graphic>
+                            <wp14:sizeRelH relativeFrom="margin">
+                                <wp14:pctWidth>0</wp14:pctWidth>
+                            </wp14:sizeRelH>
+                            <wp14:sizeRelV relativeFrom="margin">
+                                <wp14:pctHeight>0</wp14:pctHeight>
+                            </wp14:sizeRelV>
+                        </wp:anchor>
+                    </w:drawing>
+                </w:r>
+                <w:r>
+                    <w:rPr>
+                        <w:noProof/>
+                        <w:color w:val="FFFFFF" w:themeColor="background1"/>
+                        <w:sz w:val="18"/>
+                        <w:szCs w:val="18"/>
+                        <w:lang w:val="en-GB"/>
+                    </w:rPr>
+                    <w:drawing>
+                        <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
+                                   relativeHeight="251659264" behindDoc="1" locked="0" layoutInCell="1" allowOverlap="1"
+                                   wp14:anchorId="794AC814" wp14:editId="1CD6E9CA">
+                            <wp:simplePos x="0" y="0"/>
+                            <wp:positionH relativeFrom="column">
+                                <wp:posOffset>3831590</wp:posOffset>
+                            </wp:positionH>
+                            <wp:positionV relativeFrom="page">
+                                <wp:posOffset>7263130</wp:posOffset>
+                            </wp:positionV>
+                            <wp:extent cx="3991610" cy="4081146"/>
+                            <wp:effectExtent l="0" t="0" r="8890" b="0"/>
+                            <wp:wrapNone/>
+                            <wp:docPr id="263909892" name="Cerios-symbol"/>
+                            <wp:cNvGraphicFramePr>
+                                <a:graphicFrameLocks noChangeAspect="1"/>
+                            </wp:cNvGraphicFramePr>
+                            <a:graphic>
+                                <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                                    <pic:pic>
+                                        <pic:nvPicPr>
+                                            <pic:cNvPr id="263909892" name="Afbeelding 263909892"/>
+                                            <pic:cNvPicPr/>
+                                        </pic:nvPicPr>
+                                        <pic:blipFill>
+                                            <a:blip r:embed="rId3">
+                                                <a:alphaModFix amt="20000"/>
+                                                <a:extLst>
+                                                    <a:ext>
+                                                        <xsl:attribute name="uri">
+                                                            <xsl:value-of
+                                                                    select="'{28A0092B-C50C-407E-A947-70E740481C1C}'"/>
+                                                        </xsl:attribute>
+                                                        <a14:useLocalDpi val="0"/>
+                                                    </a:ext>
+                                                </a:extLst>
+                                            </a:blip>
+                                            <a:stretch>
+                                                <a:fillRect/>
+                                            </a:stretch>
+                                        </pic:blipFill>
+                                        <pic:spPr>
+                                            <a:xfrm>
+                                                <a:off x="0" y="0"/>
+                                                <a:ext cx="3991610" cy="4081146"/>
                                             </a:xfrm>
                                             <a:prstGeom prst="rect">
                                                 <a:avLst/>
