@@ -1,7 +1,7 @@
 ########################################################################################################################
 # Compose the final CVtool-backend container.
 ########################################################################################################################
-FROM eclipse-temurin:26-jre-alpine
+FROM eclipse-temurin:27-jre-alpine
 LABEL maintainer=Rob.Bosman@cerios.nl
 SHELL ["/bin/sh", "-c"]
 RUN apk upgrade --no-cache
