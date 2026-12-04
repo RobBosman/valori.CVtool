@@ -48,13 +48,14 @@
                     <xsl:when test="$text = 'Opleidingsinstituut'">Institution</xsl:when>
                     <xsl:when test="$text = 'OS &amp; Netwerken'">OS &amp; Networks</xsl:when>
                     <xsl:when test="$text = 'Overige werkervaring'">Other working experience</xsl:when>
+                    <xsl:when test="$text = 'Overzicht werkervaring'">Working experience overview</xsl:when>
                     <xsl:when test="$text = 'Periode'">Period</xsl:when>
                     <xsl:when test="$text = 'Persoonlijk profiel'">Personal profile</xsl:when>
                     <xsl:when test="$text = 'Profielschets'">Profile</xsl:when>
                     <xsl:when test="$text = 'Programmeren'">Programming</xsl:when>
                     <xsl:when test="$text = 'Publicaties'">Publications</xsl:when>
                     <xsl:when test="$text = 'Referenties'">References</xsl:when>
-                    <xsl:when test="$text = 'Referenties'">References</xsl:when>
+                    <xsl:when test="$text = 'Relevante werkervaring'">Relevant working experience</xsl:when>
                     <xsl:when test="$text = 'Resultaat'">Results</xsl:when>
                     <xsl:when test="$text = 'Resultaten'">Results</xsl:when>
                     <xsl:when test="$text = 'Rol'">Role</xsl:when>
