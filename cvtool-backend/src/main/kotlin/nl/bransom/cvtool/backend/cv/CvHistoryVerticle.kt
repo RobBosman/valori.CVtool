@@ -59,7 +59,7 @@ internal class CvHistoryVerticle : BasicVerticle(CV_HISTORY_ADDRESS) {
                         ]
                     }"""
                 ),
-                DELIVERY_OPTIONS
+                DELIVERY_OPTIONS_4
             )
             .map { it.body() }
 
