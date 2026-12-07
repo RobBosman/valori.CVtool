@@ -834,36 +834,35 @@
                             </w:drawing>
                         </w:r>
                     </w:p>
-                    <w:tbl>
-                        <w:tblPr>
-                            <w:tblStyle w:val="Tabelraster"/>
-                            <w:tblW w:w="10523" w:type="dxa"/>
-                            <w:tblCellSpacing w:w="11" w:type="dxa"/>
-                            <w:tblBorders>
-                                <w:top w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                <w:left w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                <w:bottom w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                <w:right w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                <w:insideH w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                <w:insideV w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                            </w:tblBorders>
-                            <w:tblCellMar>
-                                <w:top w:w="28" w:type="dxa"/>
-                                <w:left w:w="57" w:type="dxa"/>
-                                <w:bottom w:w="28" w:type="dxa"/>
-                                <w:right w:w="57" w:type="dxa"/>
-                            </w:tblCellMar>
-                            <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
-                                       w:noHBand="0"
-                                       w:noVBand="1"/>
-                        </w:tblPr>
-                        <w:tblGrid>
-                            <w:gridCol w:w="4021"/>
-                            <w:gridCol w:w="3124"/>
-                            <w:gridCol w:w="1681"/>
-                            <w:gridCol w:w="1697"/>
-                        </w:tblGrid>
-                        <xsl:if test="$educations">
+                    <xsl:if test="$educations">
+                        <w:tbl>
+                            <w:tblPr>
+                                <w:tblStyle w:val="Tabelraster"/>
+                                <w:tblW w:w="10523" w:type="dxa"/>
+                                <w:tblCellSpacing w:w="11" w:type="dxa"/>
+                                <w:tblBorders>
+                                    <w:top w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                    <w:left w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                    <w:bottom w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                    <w:right w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                    <w:insideH w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                    <w:insideV w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                </w:tblBorders>
+                                <w:tblCellMar>
+                                    <w:top w:w="28" w:type="dxa"/>
+                                    <w:left w:w="57" w:type="dxa"/>
+                                    <w:bottom w:w="28" w:type="dxa"/>
+                                    <w:right w:w="57" w:type="dxa"/>
+                                </w:tblCellMar>
+                                <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
+                                           w:noHBand="0" w:noVBand="1"/>
+                            </w:tblPr>
+                            <w:tblGrid>
+                                <w:gridCol w:w="4021"/>
+                                <w:gridCol w:w="3124"/>
+                                <w:gridCol w:w="1681"/>
+                                <w:gridCol w:w="1697"/>
+                            </w:tblGrid>
                             <w:tr w:rsidR="001405E4" w14:paraId="105DB0F7" w14:textId="139D4571" w:rsidTr="00EB0C84">
                                 <w:trPr>
                                     <w:trHeight w:val="284"/>
@@ -970,89 +969,49 @@
                                 <xsl:sort select="cv:year" data-type="number" order="descending"/>
                                 <xsl:sort select="cv:result"/>
                             </xsl:apply-templates>
-                            <xsl:if test="$trainings">
-                                <!-- empty row -->
-                                <w:tr w:rsidR="001405E4" w14:paraId="5EBC8C3A" w14:textId="2BF52654"
-                                      w:rsidTr="00EB0C84">
-                                    <w:trPr>
-                                        <w:trHeight w:val="284"/>
-                                        <w:tblCellSpacing w:w="11" w:type="dxa"/>
-                                    </w:trPr>
-                                    <w:tc>
-                                        <w:tcPr>
-                                            <w:tcW w:w="3988" w:type="dxa"/>
-                                            <w:tcBorders>
-                                                <w:bottom w:val="nil"/>
-                                            </w:tcBorders>
-                                            <w:vAlign w:val="center"/>
-                                        </w:tcPr>
-                                        <w:p w14:paraId="4690787F" w14:textId="77777777" w:rsidR="001405E4"
-                                             w:rsidRPr="00604B30" w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                            <w:pPr>
-                                                <w:pStyle w:val="Pa0"/>
-                                                <w:rPr>
-                                                    <w:rStyle w:val="A3"/>
-                                                </w:rPr>
-                                            </w:pPr>
-                                        </w:p>
-                                    </w:tc>
-                                    <w:tc>
-                                        <w:tcPr>
-                                            <w:tcW w:w="3102" w:type="dxa"/>
-                                            <w:tcBorders>
-                                                <w:bottom w:val="nil"/>
-                                            </w:tcBorders>
-                                            <w:vAlign w:val="center"/>
-                                        </w:tcPr>
-                                        <w:p w14:paraId="2F6B6DB0" w14:textId="77777777" w:rsidR="001405E4"
-                                             w:rsidRPr="00604B30" w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                            <w:pPr>
-                                                <w:pStyle w:val="Pa0"/>
-                                                <w:rPr>
-                                                    <w:rStyle w:val="A3"/>
-                                                </w:rPr>
-                                            </w:pPr>
-                                        </w:p>
-                                    </w:tc>
-                                    <w:tc>
-                                        <w:tcPr>
-                                            <w:tcW w:w="1659" w:type="dxa"/>
-                                            <w:tcBorders>
-                                                <w:bottom w:val="nil"/>
-                                            </w:tcBorders>
-                                            <w:vAlign w:val="center"/>
-                                        </w:tcPr>
-                                        <w:p w14:paraId="475BD2B4" w14:textId="77777777" w:rsidR="001405E4"
-                                             w:rsidRPr="00604B30" w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                            <w:pPr>
-                                                <w:rPr>
-                                                    <w:rStyle w:val="A3"/>
-                                                    <w:color w:val="212B46"/>
-                                                </w:rPr>
-                                            </w:pPr>
-                                        </w:p>
-                                    </w:tc>
-                                    <w:tc>
-                                        <w:tcPr>
-                                            <w:tcW w:w="1664" w:type="dxa"/>
-                                            <w:tcBorders>
-                                                <w:bottom w:val="nil"/>
-                                            </w:tcBorders>
-                                        </w:tcPr>
-                                        <w:p w14:paraId="76CC3164" w14:textId="77777777" w:rsidR="001405E4"
-                                             w:rsidRPr="00604B30" w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                            <w:pPr>
-                                                <w:rPr>
-                                                    <w:rStyle w:val="A3"/>
-                                                    <w:color w:val="212B46"/>
-                                                </w:rPr>
-                                            </w:pPr>
-                                        </w:p>
-                                    </w:tc>
-                                </w:tr>
-                            </xsl:if>
-                        </xsl:if>
+                        </w:tbl>
                         <xsl:if test="$trainings">
+                            <w:p w14:paraId="613F3B5E" w14:textId="77777777" w:rsidR="001B37F0"
+                                 w:rsidRDefault="001B37F0" w:rsidP="000E2D52">
+                                <w:pPr>
+                                    <w:spacing w:before="0" w:after="0"/>
+                                    <w:rPr>
+                                        <w:sz w:val="12"/>
+                                        <w:szCs w:val="12"/>
+                                    </w:rPr>
+                                </w:pPr>
+                            </w:p>
+                        </xsl:if>
+                    </xsl:if>
+                    <xsl:if test="$trainings">
+                        <w:tbl>
+                            <w:tblPr>
+                                <w:tblStyle w:val="Tabelraster"/>
+                                <w:tblW w:w="10523" w:type="dxa"/>
+                                <w:tblCellSpacing w:w="11" w:type="dxa"/>
+                                <w:tblBorders>
+                                    <w:top w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                    <w:left w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                    <w:bottom w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                    <w:right w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                    <w:insideH w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                    <w:insideV w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                </w:tblBorders>
+                                <w:tblCellMar>
+                                    <w:top w:w="28" w:type="dxa"/>
+                                    <w:left w:w="57" w:type="dxa"/>
+                                    <w:bottom w:w="28" w:type="dxa"/>
+                                    <w:right w:w="57" w:type="dxa"/>
+                                </w:tblCellMar>
+                                <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
+                                           w:noHBand="0" w:noVBand="1"/>
+                            </w:tblPr>
+                            <w:tblGrid>
+                                <w:gridCol w:w="4021"/>
+                                <w:gridCol w:w="3124"/>
+                                <w:gridCol w:w="1681"/>
+                                <w:gridCol w:w="1697"/>
+                            </w:tblGrid>
                             <w:tr w:rsidR="001405E4" w:rsidRPr="00D51FD7" w14:paraId="0566AC1C" w14:textId="128FB11B"
                                   w:rsidTr="00EB0C84">
                                 <w:trPr>
@@ -1161,8 +1120,8 @@
                                 <xsl:sort select="cv:year" data-type="number" order="descending"/>
                                 <xsl:sort select="cv:result"/>
                             </xsl:apply-templates>
-                        </xsl:if>
-                    </w:tbl>
+                        </w:tbl>
+                    </xsl:if>
                 </xsl:if>
                 <xsl:if test="$experienceOverviewItems">
                     <w:p w14:paraId="76CE181D" w14:textId="5ED47678" w:rsidR="00CC7FCE" w:rsidRPr="00926161"

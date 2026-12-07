@@ -116,7 +116,6 @@
                         <w:color w:val="FFFFFF" w:themeColor="background1"/>
                         <w:sz w:val="18"/>
                         <w:szCs w:val="18"/>
-                        <w:lang w:val="en-GB"/>
                     </w:rPr>
                     <w:drawing>
                         <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
@@ -140,12 +139,12 @@
                                 <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
                                     <pic:pic>
                                         <pic:nvPicPr>
-                                            <pic:cNvPr id="263909892" name="Afbeelding 263909892"/>
+                                            <pic:cNvPr id="263909892" name="Cerios-symbol"/>
                                             <pic:cNvPicPr/>
                                         </pic:nvPicPr>
                                         <pic:blipFill>
                                             <a:blip r:embed="rId3">
-                                                <a:alphaModFix amt="20000"/>
+                                                <a:alphaModFix amt="10000"/>
                                                 <a:extLst>
                                                     <a:ext>
                                                         <xsl:attribute name="uri">
