@@ -739,7 +739,7 @@
                         </w:sectPr>
                     </w:pPr>
                 </w:p>
-                <xsl:if test="$educations or $trainings">
+                <xsl:if test="$educations">
                     <w:p w14:paraId="453CA93E" w14:textId="1DBC2046" w:rsidR="00360E85" w:rsidRPr="00360E85"
                          w:rsidRDefault="00360E85" w:rsidP="001B37F0">
                         <w:pPr>
@@ -754,7 +754,7 @@
                             </w:rPr>
                             <w:t>
                                 <xsl:call-template name="translate">
-                                    <xsl:with-param name="text" select="'Opleidingen &amp; trainingen'"/>
+                                    <xsl:with-param name="text" select="'Opleidingen'"/>
                                 </xsl:call-template>
                             </w:t>
                         </w:r>
@@ -782,7 +782,7 @@
                                     <wp:positionV relativeFrom="line">
                                         <wp:posOffset>46966</wp:posOffset>
                                     </wp:positionV>
-                                    <wp:extent cx="1732915" cy="0"/>
+                                    <wp:extent cx="819302" cy="0"/>
                                     <wp:effectExtent l="0" t="0" r="0" b="0"/>
                                     <wp:wrapNone/>
                                     <wp:docPr id="138835206" name="Straight Connector 15"/>
@@ -795,7 +795,7 @@
                                                 <wps:spPr>
                                                     <a:xfrm flipV="1">
                                                         <a:off x="0" y="0"/>
-                                                        <a:ext cx="1732915" cy="0"/>
+                                                        <a:ext cx="819302" cy="0"/>
                                                     </a:xfrm>
                                                     <a:prstGeom prst="line">
                                                         <a:avLst/>
@@ -834,294 +834,366 @@
                             </w:drawing>
                         </w:r>
                     </w:p>
-                    <xsl:if test="$educations">
-                        <w:tbl>
-                            <w:tblPr>
-                                <w:tblStyle w:val="Tabelraster"/>
-                                <w:tblW w:w="10523" w:type="dxa"/>
+                    <w:tbl>
+                        <w:tblPr>
+                            <w:tblStyle w:val="Tabelraster"/>
+                            <w:tblW w:w="10523" w:type="dxa"/>
+                            <w:tblCellSpacing w:w="11" w:type="dxa"/>
+                            <w:tblBorders>
+                                <w:top w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                <w:left w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                <w:bottom w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                <w:right w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                <w:insideH w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                <w:insideV w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                            </w:tblBorders>
+                            <w:tblCellMar>
+                                <w:top w:w="28" w:type="dxa"/>
+                                <w:left w:w="57" w:type="dxa"/>
+                                <w:bottom w:w="28" w:type="dxa"/>
+                                <w:right w:w="57" w:type="dxa"/>
+                            </w:tblCellMar>
+                            <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
+                                       w:noHBand="0" w:noVBand="1"/>
+                        </w:tblPr>
+                        <w:tblGrid>
+                            <w:gridCol w:w="4021"/>
+                            <w:gridCol w:w="3124"/>
+                            <w:gridCol w:w="1681"/>
+                            <w:gridCol w:w="1697"/>
+                        </w:tblGrid>
+                        <w:tr w:rsidR="001405E4" w14:paraId="105DB0F7" w14:textId="139D4571" w:rsidTr="00EB0C84">
+                            <w:trPr>
+                                <w:trHeight w:val="284"/>
                                 <w:tblCellSpacing w:w="11" w:type="dxa"/>
-                                <w:tblBorders>
-                                    <w:top w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                    <w:left w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                    <w:bottom w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                    <w:right w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                    <w:insideH w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                    <w:insideV w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                </w:tblBorders>
-                                <w:tblCellMar>
-                                    <w:top w:w="28" w:type="dxa"/>
-                                    <w:left w:w="57" w:type="dxa"/>
-                                    <w:bottom w:w="28" w:type="dxa"/>
-                                    <w:right w:w="57" w:type="dxa"/>
-                                </w:tblCellMar>
-                                <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
-                                           w:noHBand="0" w:noVBand="1"/>
-                            </w:tblPr>
-                            <w:tblGrid>
-                                <w:gridCol w:w="4021"/>
-                                <w:gridCol w:w="3124"/>
-                                <w:gridCol w:w="1681"/>
-                                <w:gridCol w:w="1697"/>
-                            </w:tblGrid>
-                            <w:tr w:rsidR="001405E4" w14:paraId="105DB0F7" w14:textId="139D4571" w:rsidTr="00EB0C84">
-                                <w:trPr>
-                                    <w:trHeight w:val="284"/>
-                                    <w:tblCellSpacing w:w="11" w:type="dxa"/>
-                                </w:trPr>
-                                <w:tc>
-                                    <w:tcPr>
-                                        <w:tcW w:w="3988" w:type="dxa"/>
-                                    </w:tcPr>
-                                    <w:p w14:paraId="6E5835BD" w14:textId="77777777" w:rsidR="001405E4"
-                                         w:rsidRPr="00D51FD7"
-                                         w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                        <w:pPr>
-                                            <w:pStyle w:val="Pa0"/>
-                                        </w:pPr>
-                                        <w:proofErr w:type="spellStart"/>
-                                        <w:r w:rsidRPr="00D51FD7">
-                                            <w:rPr>
-                                                <w:rStyle w:val="A1"/>
-                                                <w:noProof/>
-                                            </w:rPr>
-                                            <w:t>
-                                                <xsl:call-template name="translate">
-                                                    <xsl:with-param name="text" select="'Opleiding'"/>
-                                                </xsl:call-template>
-                                            </w:t>
-                                        </w:r>
-                                        <w:proofErr w:type="spellEnd"/>
-                                    </w:p>
-                                </w:tc>
-                                <w:tc>
-                                    <w:tcPr>
-                                        <w:tcW w:w="3102" w:type="dxa"/>
-                                    </w:tcPr>
-                                    <w:p w14:paraId="49127A03" w14:textId="77777777" w:rsidR="001405E4"
-                                         w:rsidRPr="00D51FD7"
-                                         w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                        <w:pPr>
-                                            <w:pStyle w:val="Pa0"/>
-                                        </w:pPr>
-                                        <w:proofErr w:type="spellStart"/>
-                                        <w:r w:rsidRPr="00D51FD7">
-                                            <w:rPr>
-                                                <w:keepNext/>
-                                                <w:keepLines/>
-                                                <w:rStyle w:val="A1"/>
-                                                <w:noProof/>
-                                            </w:rPr>
-                                            <w:t>
-                                                <xsl:call-template name="translate">
-                                                    <xsl:with-param name="text" select="'Onderwijsinstelling'"/>
-                                                </xsl:call-template>
-                                            </w:t>
-                                        </w:r>
-                                        <w:proofErr w:type="spellEnd"/>
-                                    </w:p>
-                                </w:tc>
-                                <w:tc>
-                                    <w:tcPr>
-                                        <w:tcW w:w="1659" w:type="dxa"/>
-                                    </w:tcPr>
-                                    <w:p w14:paraId="64DFA393" w14:textId="77777777" w:rsidR="001405E4"
-                                         w:rsidRPr="00D51FD7"
-                                         w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                        <w:r w:rsidRPr="00D51FD7">
-                                            <w:rPr>
-                                                <w:keepNext/>
-                                                <w:keepLines/>
-                                                <w:rStyle w:val="A1"/>
-                                                <w:noProof/>
-                                            </w:rPr>
-                                            <w:t>
-                                                <xsl:call-template name="translate">
-                                                    <xsl:with-param name="text" select="'Periode'"/>
-                                                </xsl:call-template>
-                                            </w:t>
-                                        </w:r>
-                                    </w:p>
-                                </w:tc>
-                                <w:tc>
-                                    <w:tcPr>
-                                        <w:tcW w:w="1664" w:type="dxa"/>
-                                    </w:tcPr>
-                                    <w:p w14:paraId="137DCB48" w14:textId="7A3BB070" w:rsidR="001405E4"
-                                         w:rsidRPr="00D51FD7"
-                                         w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                        <w:r w:rsidRPr="00D51FD7">
-                                            <w:rPr>
-                                                <w:keepNext/>
-                                                <w:keepLines/>
-                                                <w:rStyle w:val="A1"/>
-                                                <w:noProof/>
-                                            </w:rPr>
-                                            <w:t>
-                                                <xsl:call-template name="translate">
-                                                    <xsl:with-param name="text" select="'Diploma'"/>
-                                                </xsl:call-template>
-                                            </w:t>
-                                        </w:r>
-                                    </w:p>
-                                </w:tc>
-                            </w:tr>
-                            <xsl:apply-templates select="$educations">
-                                <xsl:sort select="cv:year" data-type="number" order="descending"/>
-                                <xsl:sort select="cv:result"/>
-                            </xsl:apply-templates>
-                        </w:tbl>
-                        <xsl:if test="$trainings">
-                            <w:p w14:paraId="613F3B5E" w14:textId="77777777" w:rsidR="001B37F0"
-                                 w:rsidRDefault="001B37F0" w:rsidP="000E2D52">
-                                <w:pPr>
-                                    <w:spacing w:before="0" w:after="0"/>
-                                    <w:rPr>
-                                        <w:sz w:val="12"/>
-                                        <w:szCs w:val="12"/>
-                                    </w:rPr>
-                                </w:pPr>
-                            </w:p>
-                        </xsl:if>
-                    </xsl:if>
-                    <xsl:if test="$trainings">
-                        <w:tbl>
-                            <w:tblPr>
-                                <w:tblStyle w:val="Tabelraster"/>
-                                <w:tblW w:w="10523" w:type="dxa"/>
-                                <w:tblCellSpacing w:w="11" w:type="dxa"/>
-                                <w:tblBorders>
-                                    <w:top w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                    <w:left w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                    <w:bottom w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                    <w:right w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                    <w:insideH w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                    <w:insideV w:val="none" w:sz="0" w:space="0" w:color="auto"/>
-                                </w:tblBorders>
-                                <w:tblCellMar>
-                                    <w:top w:w="28" w:type="dxa"/>
-                                    <w:left w:w="57" w:type="dxa"/>
-                                    <w:bottom w:w="28" w:type="dxa"/>
-                                    <w:right w:w="57" w:type="dxa"/>
-                                </w:tblCellMar>
-                                <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
-                                           w:noHBand="0" w:noVBand="1"/>
-                            </w:tblPr>
-                            <w:tblGrid>
-                                <w:gridCol w:w="4021"/>
-                                <w:gridCol w:w="3124"/>
-                                <w:gridCol w:w="1681"/>
-                                <w:gridCol w:w="1697"/>
-                            </w:tblGrid>
-                            <w:tr w:rsidR="001405E4" w:rsidRPr="00D51FD7" w14:paraId="0566AC1C" w14:textId="128FB11B"
-                                  w:rsidTr="00EB0C84">
-                                <w:trPr>
-                                    <w:trHeight w:val="284"/>
-                                    <w:tblCellSpacing w:w="11" w:type="dxa"/>
-                                </w:trPr>
-                                <w:tc>
-                                    <w:tcPr>
-                                        <w:tcW w:w="3988" w:type="dxa"/>
-                                        <w:vAlign w:val="center"/>
-                                    </w:tcPr>
-                                    <w:p w14:paraId="025C814A" w14:textId="77777777" w:rsidR="001405E4"
-                                         w:rsidRPr="00D51FD7"
-                                         w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                        <w:pPr>
+                            </w:trPr>
+                            <w:tc>
+                                <w:tcPr>
+                                    <w:tcW w:w="3988" w:type="dxa"/>
+                                </w:tcPr>
+                                <w:p w14:paraId="6E5835BD" w14:textId="77777777" w:rsidR="001405E4" w:rsidRPr="00D51FD7"
+                                     w:rsidRDefault="001405E4" w:rsidP="001405E4">
+                                    <w:pPr>
+                                        <w:pStyle w:val="Pa0"/>
+                                    </w:pPr>
+                                    <w:proofErr w:type="spellStart"/>
+                                    <w:r w:rsidRPr="00D51FD7">
+                                        <w:rPr>
+                                            <w:rStyle w:val="A1"/>
+                                            <w:noProof/>
+                                        </w:rPr>
+                                        <w:t>
+                                            <xsl:call-template name="translate">
+                                                <xsl:with-param name="text" select="'Opleiding'"/>
+                                            </xsl:call-template>
+                                        </w:t>
+                                    </w:r>
+                                    <w:proofErr w:type="spellEnd"/>
+                                </w:p>
+                            </w:tc>
+                            <w:tc>
+                                <w:tcPr>
+                                    <w:tcW w:w="3102" w:type="dxa"/>
+                                </w:tcPr>
+                                <w:p w14:paraId="49127A03" w14:textId="77777777" w:rsidR="001405E4" w:rsidRPr="00D51FD7"
+                                     w:rsidRDefault="001405E4" w:rsidP="001405E4">
+                                    <w:pPr>
+                                        <w:pStyle w:val="Pa0"/>
+                                    </w:pPr>
+                                    <w:proofErr w:type="spellStart"/>
+                                    <w:r w:rsidRPr="00D51FD7">
+                                        <w:rPr>
                                             <w:keepNext/>
                                             <w:keepLines/>
-                                            <w:pStyle w:val="Pa0"/>
-                                        </w:pPr>
-                                        <w:r w:rsidRPr="00D51FD7">
-                                            <w:rPr>
-                                                <w:rStyle w:val="A1"/>
-                                                <w:noProof/>
-                                            </w:rPr>
-                                            <w:t>
-                                                <xsl:call-template name="translate">
-                                                    <xsl:with-param name="text" select="'Trainingen'"/>
-                                                </xsl:call-template>
-                                            </w:t>
-                                        </w:r>
-                                    </w:p>
-                                </w:tc>
-                                <w:tc>
-                                    <w:tcPr>
-                                        <w:tcW w:w="3102" w:type="dxa"/>
-                                        <w:vAlign w:val="center"/>
-                                    </w:tcPr>
-                                    <w:p w14:paraId="31D89CCB" w14:textId="35FC9C76" w:rsidR="001405E4"
-                                         w:rsidRPr="00D51FD7"
-                                         w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                        <w:pPr>
+                                            <w:rStyle w:val="A1"/>
+                                            <w:noProof/>
+                                        </w:rPr>
+                                        <w:t>
+                                            <xsl:call-template name="translate">
+                                                <xsl:with-param name="text" select="'Onderwijsinstelling'"/>
+                                            </xsl:call-template>
+                                        </w:t>
+                                    </w:r>
+                                    <w:proofErr w:type="spellEnd"/>
+                                </w:p>
+                            </w:tc>
+                            <w:tc>
+                                <w:tcPr>
+                                    <w:tcW w:w="1659" w:type="dxa"/>
+                                </w:tcPr>
+                                <w:p w14:paraId="64DFA393" w14:textId="77777777" w:rsidR="001405E4" w:rsidRPr="00D51FD7"
+                                     w:rsidRDefault="001405E4" w:rsidP="001405E4">
+                                    <w:r w:rsidRPr="00D51FD7">
+                                        <w:rPr>
                                             <w:keepNext/>
                                             <w:keepLines/>
-                                            <w:pStyle w:val="Pa0"/>
-                                        </w:pPr>
-                                        <w:r>
-                                            <w:rPr>
-                                                <w:rStyle w:val="A1"/>
-                                                <w:noProof/>
-                                            </w:rPr>
-                                            <w:t>
-                                                <xsl:call-template name="translate">
-                                                    <xsl:with-param name="text" select="'Opleidingsinstituut'"/>
-                                                </xsl:call-template>
-                                            </w:t>
-                                        </w:r>
-                                    </w:p>
-                                </w:tc>
-                                <w:tc>
-                                    <w:tcPr>
-                                        <w:tcW w:w="1659" w:type="dxa"/>
-                                        <w:vAlign w:val="center"/>
-                                    </w:tcPr>
-                                    <w:p w14:paraId="5E03F854" w14:textId="77777777" w:rsidR="001405E4"
-                                         w:rsidRPr="00D51FD7"
-                                         w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                        <w:r w:rsidRPr="00D51FD7">
-                                            <w:rPr>
-                                                <w:keepNext/>
-                                                <w:keepLines/>
-                                                <w:rStyle w:val="A1"/>
-                                                <w:noProof/>
-                                            </w:rPr>
-                                            <w:t>
-                                                <xsl:call-template name="translate">
-                                                    <xsl:with-param name="text" select="'Periode'"/>
-                                                </xsl:call-template>
-                                            </w:t>
-                                        </w:r>
-                                    </w:p>
-                                </w:tc>
-                                <w:tc>
-                                    <w:tcPr>
-                                        <w:tcW w:w="1664" w:type="dxa"/>
-                                    </w:tcPr>
-                                    <w:p w14:paraId="2D8A2251" w14:textId="78D428AA" w:rsidR="001405E4"
-                                         w:rsidRPr="00D51FD7"
-                                         w:rsidRDefault="001405E4" w:rsidP="001405E4">
-                                        <w:r>
-                                            <w:rPr>
-                                                <w:keepNext/>
-                                                <w:keepLines/>
-                                                <w:rStyle w:val="A1"/>
-                                                <w:noProof/>
-                                            </w:rPr>
-                                            <w:t>
-                                                <xsl:call-template name="translate">
-                                                    <xsl:with-param name="text" select="'Certificaat'"/>
-                                                </xsl:call-template>
-                                            </w:t>
-                                        </w:r>
-                                    </w:p>
-                                </w:tc>
-                            </w:tr>
-                            <xsl:apply-templates select="$trainings">
-                                <xsl:sort select="cv:year" data-type="number" order="descending"/>
-                                <xsl:sort select="cv:result"/>
-                            </xsl:apply-templates>
-                        </w:tbl>
-                    </xsl:if>
+                                            <w:rStyle w:val="A1"/>
+                                            <w:noProof/>
+                                        </w:rPr>
+                                        <w:t>
+                                            <xsl:call-template name="translate">
+                                                <xsl:with-param name="text" select="'Periode'"/>
+                                            </xsl:call-template>
+                                        </w:t>
+                                    </w:r>
+                                </w:p>
+                            </w:tc>
+                            <w:tc>
+                                <w:tcPr>
+                                    <w:tcW w:w="1664" w:type="dxa"/>
+                                </w:tcPr>
+                                <w:p w14:paraId="137DCB48" w14:textId="7A3BB070" w:rsidR="001405E4" w:rsidRPr="00D51FD7"
+                                     w:rsidRDefault="001405E4" w:rsidP="001405E4">
+                                    <w:r w:rsidRPr="00D51FD7">
+                                        <w:rPr>
+                                            <w:keepNext/>
+                                            <w:keepLines/>
+                                            <w:rStyle w:val="A1"/>
+                                            <w:noProof/>
+                                        </w:rPr>
+                                        <w:t>
+                                            <xsl:call-template name="translate">
+                                                <xsl:with-param name="text" select="'Diploma'"/>
+                                            </xsl:call-template>
+                                        </w:t>
+                                    </w:r>
+                                </w:p>
+                            </w:tc>
+                        </w:tr>
+                        <xsl:apply-templates select="$educations">
+                            <xsl:sort select="cv:year" data-type="number" order="descending"/>
+                            <xsl:sort select="cv:result"/>
+                        </xsl:apply-templates>
+                    </w:tbl>
+                </xsl:if>
+                <xsl:if test="$trainings">
+                    <w:p w14:paraId="453CA93E" w14:textId="1DBC2046" w:rsidR="00360E85" w:rsidRPr="00360E85"
+                         w:rsidRDefault="00360E85" w:rsidP="001B37F0">
+                        <w:pPr>
+                            <w:keepNext/>
+                            <w:keepLines/>
+                            <w:pStyle w:val="Titel"/>
+                            <w:spacing w:after="0"/>
+                        </w:pPr>
+                        <w:r w:rsidR="00604B30" w:rsidRPr="005815D4">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>
+                                <xsl:call-template name="translate">
+                                    <xsl:with-param name="text" select="'Trainingen'"/>
+                                </xsl:call-template>
+                            </w:t>
+                        </w:r>
+                    </w:p>
+                    <w:p w14:paraId="405ED012" w14:textId="3780D16F" w:rsidR="008F604A" w:rsidRPr="00046F7D"
+                         w:rsidRDefault="00222CB1" w:rsidP="00EB0C84">
+                        <w:pPr>
+                            <w:keepNext/>
+                            <w:keepLines/>
+                            <w:spacing w:after="0"/>
+                            <w:rPr>
+                                <w:sz w:val="12"/>
+                                <w:szCs w:val="12"/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidR="00222CB1" w:rsidRPr="00DD51DC">
+                            <w:drawing>
+                                <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
+                                           relativeHeight="251653120" behindDoc="0" locked="0" layoutInCell="1"
+                                           allowOverlap="1" wp14:anchorId="4B170C29" wp14:editId="5CBD62C0">
+                                    <wp:simplePos x="0" y="0"/>
+                                    <wp:positionH relativeFrom="margin">
+                                        <wp:align>left</wp:align>
+                                    </wp:positionH>
+                                    <wp:positionV relativeFrom="line">
+                                        <wp:posOffset>46966</wp:posOffset>
+                                    </wp:positionV>
+                                    <wp:extent cx="724204" cy="0"/>
+                                    <wp:effectExtent l="0" t="0" r="0" b="0"/>
+                                    <wp:wrapNone/>
+                                    <wp:docPr id="138835206" name="Straight Connector 15"/>
+                                    <wp:cNvGraphicFramePr/>
+                                    <a:graphic>
+                                        <a:graphicData
+                                                uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+                                            <wps:wsp>
+                                                <wps:cNvCnPr/>
+                                                <wps:spPr>
+                                                    <a:xfrm flipV="1">
+                                                        <a:off x="0" y="0"/>
+                                                        <a:ext cx="724204" cy="0"/>
+                                                    </a:xfrm>
+                                                    <a:prstGeom prst="line">
+                                                        <a:avLst/>
+                                                    </a:prstGeom>
+                                                    <a:ln>
+                                                        <a:solidFill>
+                                                            <a:srgbClr val="55DD94"/>
+                                                        </a:solidFill>
+                                                    </a:ln>
+                                                </wps:spPr>
+                                                <wps:style>
+                                                    <a:lnRef idx="2">
+                                                        <a:schemeClr val="accent6"/>
+                                                    </a:lnRef>
+                                                    <a:fillRef idx="0">
+                                                        <a:schemeClr val="accent6"/>
+                                                    </a:fillRef>
+                                                    <a:effectRef idx="1">
+                                                        <a:schemeClr val="accent6"/>
+                                                    </a:effectRef>
+                                                    <a:fontRef idx="minor">
+                                                        <a:schemeClr val="tx1"/>
+                                                    </a:fontRef>
+                                                </wps:style>
+                                                <wps:bodyPr/>
+                                            </wps:wsp>
+                                        </a:graphicData>
+                                    </a:graphic>
+                                    <wp14:sizeRelH relativeFrom="margin">
+                                        <wp14:pctWidth>0</wp14:pctWidth>
+                                    </wp14:sizeRelH>
+                                    <wp14:sizeRelV relativeFrom="margin">
+                                        <wp14:pctHeight>0</wp14:pctHeight>
+                                    </wp14:sizeRelV>
+                                </wp:anchor>
+                            </w:drawing>
+                        </w:r>
+                    </w:p>
+                    <w:tbl>
+                        <w:tblPr>
+                            <w:tblStyle w:val="Tabelraster"/>
+                            <w:tblW w:w="10523" w:type="dxa"/>
+                            <w:tblCellSpacing w:w="11" w:type="dxa"/>
+                            <w:tblBorders>
+                                <w:top w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                <w:left w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                <w:bottom w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                <w:right w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                <w:insideH w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                                <w:insideV w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+                            </w:tblBorders>
+                            <w:tblCellMar>
+                                <w:top w:w="28" w:type="dxa"/>
+                                <w:left w:w="57" w:type="dxa"/>
+                                <w:bottom w:w="28" w:type="dxa"/>
+                                <w:right w:w="57" w:type="dxa"/>
+                            </w:tblCellMar>
+                            <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
+                                       w:noHBand="0" w:noVBand="1"/>
+                        </w:tblPr>
+                        <w:tblGrid>
+                            <w:gridCol w:w="4021"/>
+                            <w:gridCol w:w="3124"/>
+                            <w:gridCol w:w="1681"/>
+                            <w:gridCol w:w="1697"/>
+                        </w:tblGrid>
+                        <w:tr w:rsidR="001405E4" w:rsidRPr="00D51FD7" w14:paraId="0566AC1C" w14:textId="128FB11B"
+                              w:rsidTr="00EB0C84">
+                            <w:trPr>
+                                <w:trHeight w:val="284"/>
+                                <w:tblCellSpacing w:w="11" w:type="dxa"/>
+                            </w:trPr>
+                            <w:tc>
+                                <w:tcPr>
+                                    <w:tcW w:w="3988" w:type="dxa"/>
+                                    <w:vAlign w:val="center"/>
+                                </w:tcPr>
+                                <w:p w14:paraId="025C814A" w14:textId="77777777" w:rsidR="001405E4" w:rsidRPr="00D51FD7"
+                                     w:rsidRDefault="001405E4" w:rsidP="001405E4">
+                                    <w:pPr>
+                                        <w:keepNext/>
+                                        <w:keepLines/>
+                                        <w:pStyle w:val="Pa0"/>
+                                    </w:pPr>
+                                    <w:r w:rsidRPr="00D51FD7">
+                                        <w:rPr>
+                                            <w:rStyle w:val="A1"/>
+                                            <w:noProof/>
+                                        </w:rPr>
+                                        <w:t>
+                                            <xsl:call-template name="translate">
+                                                <xsl:with-param name="text" select="'Trainingen'"/>
+                                            </xsl:call-template>
+                                        </w:t>
+                                    </w:r>
+                                </w:p>
+                            </w:tc>
+                            <w:tc>
+                                <w:tcPr>
+                                    <w:tcW w:w="3102" w:type="dxa"/>
+                                    <w:vAlign w:val="center"/>
+                                </w:tcPr>
+                                <w:p w14:paraId="31D89CCB" w14:textId="35FC9C76" w:rsidR="001405E4" w:rsidRPr="00D51FD7"
+                                     w:rsidRDefault="001405E4" w:rsidP="001405E4">
+                                    <w:pPr>
+                                        <w:keepNext/>
+                                        <w:keepLines/>
+                                        <w:pStyle w:val="Pa0"/>
+                                    </w:pPr>
+                                    <w:r>
+                                        <w:rPr>
+                                            <w:rStyle w:val="A1"/>
+                                            <w:noProof/>
+                                        </w:rPr>
+                                        <w:t>
+                                            <xsl:call-template name="translate">
+                                                <xsl:with-param name="text" select="'Opleidingsinstituut'"/>
+                                            </xsl:call-template>
+                                        </w:t>
+                                    </w:r>
+                                </w:p>
+                            </w:tc>
+                            <w:tc>
+                                <w:tcPr>
+                                    <w:tcW w:w="1659" w:type="dxa"/>
+                                    <w:vAlign w:val="center"/>
+                                </w:tcPr>
+                                <w:p w14:paraId="5E03F854" w14:textId="77777777" w:rsidR="001405E4" w:rsidRPr="00D51FD7"
+                                     w:rsidRDefault="001405E4" w:rsidP="001405E4">
+                                    <w:r w:rsidRPr="00D51FD7">
+                                        <w:rPr>
+                                            <w:keepNext/>
+                                            <w:keepLines/>
+                                            <w:rStyle w:val="A1"/>
+                                            <w:noProof/>
+                                        </w:rPr>
+                                        <w:t>
+                                            <xsl:call-template name="translate">
+                                                <xsl:with-param name="text" select="'Periode'"/>
+                                            </xsl:call-template>
+                                        </w:t>
+                                    </w:r>
+                                </w:p>
+                            </w:tc>
+                            <w:tc>
+                                <w:tcPr>
+                                    <w:tcW w:w="1664" w:type="dxa"/>
+                                </w:tcPr>
+                                <w:p w14:paraId="2D8A2251" w14:textId="78D428AA" w:rsidR="001405E4" w:rsidRPr="00D51FD7"
+                                     w:rsidRDefault="001405E4" w:rsidP="001405E4">
+                                    <w:r>
+                                        <w:rPr>
+                                            <w:keepNext/>
+                                            <w:keepLines/>
+                                            <w:rStyle w:val="A1"/>
+                                            <w:noProof/>
+                                        </w:rPr>
+                                        <w:t>
+                                            <xsl:call-template name="translate">
+                                                <xsl:with-param name="text" select="'Certificaat'"/>
+                                            </xsl:call-template>
+                                        </w:t>
+                                    </w:r>
+                                </w:p>
+                            </w:tc>
+                        </w:tr>
+                        <xsl:apply-templates select="$trainings">
+                            <xsl:sort select="cv:year" data-type="number" order="descending"/>
+                            <xsl:sort select="cv:result"/>
+                        </xsl:apply-templates>
+                    </w:tbl>
                 </xsl:if>
                 <xsl:if test="$experienceOverviewItems">
                     <w:p w14:paraId="76CE181D" w14:textId="5ED47678" w:rsidR="00CC7FCE" w:rsidRPr="00926161"

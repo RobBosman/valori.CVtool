@@ -22,7 +22,7 @@ const htmlRoot = document.getElementsByTagName("html")[0];
 htmlRoot.style.border = dtap.borderStyle;
 htmlRoot.style.height = dtap.borderStyle ? "calc(100% - 12px)" : "100%";
 
-export const appVersion = `${dtap.label} versie 2026-12-07`;
+export const appVersion = `${dtap.label} versie 2026-12-16`;
 
 epicRegistry.register(
   ...errorEpics,
