@@ -738,6 +738,137 @@
                             <w:docGrid w:linePitch="360"/>
                         </w:sectPr>
                     </w:pPr>
+                    <w:r>
+                        <w:drawing>
+                            <wp:anchor distT="0" distB="0" distL="114300" distR="114300" simplePos="0"
+                                       relativeHeight="251660288" behindDoc="0" locked="0" layoutInCell="1"
+                                       allowOverlap="0" wp14:anchorId="62E7CDD1" wp14:editId="26108C52">
+                                <wp:simplePos x="0" y="0"/>
+                                <wp:positionH relativeFrom="margin">
+                                    <wp:posOffset>1936115</wp:posOffset>
+                                </wp:positionH>
+                                <wp:positionV relativeFrom="paragraph">
+                                    <wp:posOffset>1198245</wp:posOffset>
+                                </wp:positionV>
+                                <wp:extent cx="3160395" cy="384175"/>
+                                <wp:effectExtent l="0" t="0" r="1905" b="0"/>
+                                <wp:wrapTopAndBottom/>
+                                <wp:docPr id="754824561" name="Text Box skills"/>
+                                <wp:cNvGraphicFramePr/>
+                                <a:graphic>
+                                    <a:graphicData
+                                            uri="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+                                        <wps:wsp>
+                                            <wps:cNvSpPr txBox="1"/>
+                                            <wps:spPr>
+                                                <a:xfrm>
+                                                    <a:off x="0" y="0"/>
+                                                    <a:ext cx="3160395" cy="384175"/>
+                                                </a:xfrm>
+                                                <a:prstGeom prst="rect">
+                                                    <a:avLst/>
+                                                </a:prstGeom>
+                                                <a:solidFill>
+                                                    <a:schemeClr val="bg1">
+                                                        <a:lumMod val="95000"/>
+                                                    </a:schemeClr>
+                                                </a:solidFill>
+                                                <a:ln w="6350">
+                                                    <a:noFill/>
+                                                </a:ln>
+                                            </wps:spPr>
+                                            <wps:txbx>
+                                                <w:txbxContent>
+                                                    <w:p w14:paraId="2F7F08DF" w14:textId="77777777" w:rsidR="0021127B"
+                                                         w:rsidRPr="00D51FD7" w:rsidRDefault="00000000"
+                                                         w:rsidP="00F42FF1">
+                                                        <w:pPr>
+                                                            <w:tabs>
+                                                                <w:tab w:val="left" w:pos="1418"/>
+                                                                <w:tab w:val="left" w:pos="3261"/>
+                                                                <w:tab w:val="left" w:pos="3969"/>
+                                                            </w:tabs>
+                                                            <w:spacing w:after="0"/>
+                                                            <w:jc w:val="center"/>
+                                                        </w:pPr>
+                                                        <w:r w:rsidRPr="00545E7E">
+                                                            <w:rPr>
+                                                                <w:rStyle w:val="Cerios-niveau"/>
+                                                                <w:color w:val="55DD94"/>
+                                                                <w:sz w:val="18"/>
+                                                                <w:szCs w:val="18"/>
+                                                            </w:rPr>
+                                                            <w:t></w:t>
+                                                        </w:r>
+                                                        <w:r w:rsidRPr="00D51FD7">
+                                                            <w:rPr>
+                                                                <w:color w:val="212B46"/>
+                                                                <w:sz w:val="18"/>
+                                                                <w:szCs w:val="18"/>
+                                                            </w:rPr>
+                                                            <w:t xml:space="preserve"> basis</w:t>
+                                                            <w:tab/>
+                                                        </w:r>
+                                                        <w:r w:rsidRPr="00545E7E">
+                                                            <w:rPr>
+                                                                <w:rStyle w:val="Cerios-niveau"/>
+                                                                <w:color w:val="55DD94"/>
+                                                                <w:sz w:val="18"/>
+                                                                <w:szCs w:val="18"/>
+                                                            </w:rPr>
+                                                            <w:t></w:t>
+                                                        </w:r>
+                                                        <w:r w:rsidRPr="00D51FD7">
+                                                            <w:rPr>
+                                                                <w:color w:val="212B46"/>
+                                                                <w:sz w:val="18"/>
+                                                                <w:szCs w:val="18"/>
+                                                            </w:rPr>
+                                                            <w:t xml:space="preserve"> gevorderd</w:t>
+                                                            <w:tab/>
+                                                        </w:r>
+                                                        <w:r w:rsidRPr="00545E7E">
+                                                            <w:rPr>
+                                                                <w:rStyle w:val="Cerios-niveau"/>
+                                                                <w:color w:val="55DD94"/>
+                                                                <w:sz w:val="18"/>
+                                                                <w:szCs w:val="18"/>
+                                                            </w:rPr>
+                                                            <w:t></w:t>
+                                                        </w:r>
+                                                        <w:r w:rsidRPr="00D51FD7">
+                                                            <w:rPr>
+                                                                <w:color w:val="212B46"/>
+                                                                <w:sz w:val="18"/>
+                                                                <w:szCs w:val="18"/>
+                                                            </w:rPr>
+                                                            <w:t xml:space="preserve"> ervaren</w:t>
+                                                        </w:r>
+                                                    </w:p>
+                                                </w:txbxContent>
+                                            </wps:txbx>
+                                            <wps:bodyPr rot="0" spcFirstLastPara="0" vertOverflow="overflow"
+                                                        horzOverflow="overflow" vert="horz" wrap="square" lIns="91440"
+                                                        tIns="108000" rIns="91440" bIns="108000" numCol="1" spcCol="0"
+                                                        rtlCol="0" fromWordArt="0" anchor="ctr" anchorCtr="0"
+                                                        forceAA="0" compatLnSpc="1">
+                                                <a:prstTxWarp prst="textNoShape">
+                                                    <a:avLst/>
+                                                </a:prstTxWarp>
+                                                <a:spAutoFit/>
+                                            </wps:bodyPr>
+                                        </wps:wsp>
+                                    </a:graphicData>
+                                </a:graphic>
+                                <wp14:sizeRelH relativeFrom="margin">
+                                    <wp14:pctWidth>0</wp14:pctWidth>
+                                </wp14:sizeRelH>
+                                <wp14:sizeRelV relativeFrom="margin">
+                                    <wp14:pctHeight>0</wp14:pctHeight>
+                                </wp14:sizeRelV>
+                            </wp:anchor>
+                        </w:drawing>
+                    </w:r>
                 </w:p>
                 <xsl:if test="$educations">
                     <w:p w14:paraId="453CA93E" w14:textId="1DBC2046" w:rsidR="00360E85" w:rsidRPr="00360E85"
