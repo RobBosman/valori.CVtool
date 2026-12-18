@@ -25,7 +25,7 @@ export const loadThemeByName = (themeName) => {
 const defaultUserPrefs = {
   locale: "nl_NL",
   theme: "ceriosBlue",
-  docxTemplate: "STANDARD"
+  docxTemplate: "COMPACT"
 };
 
 export const initializeUI = () => {

@@ -154,7 +154,7 @@ internal class CvGenerateVerticle : DebouncingVerticle(CV_GENERATE_ADDRESS) {
      *   {
      *     "locale": "nl_NL",
      *     "accountId": "id-of-account-to-generate-cv-for",
-     *     "docxTemplate": "STANDARD"
+     *     "docxTemplate": "COMPACT"
      *   }
      *
      * Response:

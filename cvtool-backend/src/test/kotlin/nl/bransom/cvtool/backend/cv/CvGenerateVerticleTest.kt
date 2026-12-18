@@ -16,7 +16,7 @@ internal class CvGenerateVerticleTest {
     }
 
     @ParameterizedTest
-    @ValueSource(strings = ["STANDARD"])
+    @ValueSource(strings = ["STANDARD", "COMPACT"])
     fun jsonToXml(docxTemplate: String) {
         val xml = javaClass.getResource("/test-cv.xml")!!.readBytes()
         val xslt = CvGenerateVerticle.createXslTemplate(docxTemplate, "/test.xsl")
@@ -27,7 +27,7 @@ internal class CvGenerateVerticleTest {
     }
 
     @ParameterizedTest
-    @ValueSource(strings = ["STANDARD"])
+    @ValueSource(strings = ["STANDARD", "COMPACT"])
     fun generateDocx(docxTemplate: String) {
         val generator = CvGenerateVerticle()
 
