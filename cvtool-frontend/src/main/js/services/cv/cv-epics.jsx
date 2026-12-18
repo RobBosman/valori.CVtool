@@ -74,10 +74,13 @@ export const cvEpics = [
   ),
 
   // Fetch a demo-cv from the backend server.
-  (action$) => action$.pipe(
+  (action$, state$) => action$.pipe(
     ofType(cvActions.fetchDemoCv.type),
     rx.map(action => action.payload),
-    rx.mergeMap(payload => cvServices.fetchDemoCvAtRemote(payload.accountId, payload.locale, eventBusClient.sendEvent)),
+    rx.withLatestFrom(state$),
+    rx.mergeMap(([accountId, state]) =>
+      cvServices.fetchDemoCvAtRemote(accountId, state.ui.userPrefs.locale, state.ui.userPrefs.docxTemplate, eventBusClient.sendEvent)
+    ),
     rx.filter(Boolean), // filter debounced events
     rx.tap(demoCv => cvServices.downloadDocxFile(demoCv.fileName, demoCv.docxB64)),
     rx.ignoreElements()

@@ -118,7 +118,7 @@ internal class CvGenerateVerticle : DebouncingVerticle(CV_GENERATE_ADDRESS) {
                 }
         }
 
-        // CV_$LOCALE_$BRAND_$ACCOUNT_NAME_[TEMPLATE-OVERRIDE].docx, e.g. CV_NL_Cerios_RobBosman_[VALORI-CLASSIC].docx
+        // CV_$LOCALE_$BRAND_$ACCOUNT_NAME_[TEMPLATE-OVERRIDE].docx, e.g. CV_NL_Cerios_RobBosman_[COMPACT].docx
         internal fun composeFileName(
             cvEntities: JsonObject,
             locale: String,
@@ -153,8 +153,8 @@ internal class CvGenerateVerticle : DebouncingVerticle(CV_GENERATE_ADDRESS) {
      * Expected message body:
      *   {
      *     "locale": "nl_NL",
-     *     "accountId": "id-of-account-to-generate-cv-for",
-     *     "docxTemplate": "COMPACT"
+     *     "docxTemplate": "COMPACT",
+     *     "accountId": "id-of-account-to-generate-cv-for"
      *   }
      *
      * Response:
@@ -165,8 +165,8 @@ internal class CvGenerateVerticle : DebouncingVerticle(CV_GENERATE_ADDRESS) {
      */
     override fun handleRequest(message: Message<JsonObject>) {
         val locale = message.body().getString("locale", "nl_NL")
+        val docxTemplate = message.body().getString("docxTemplate", "COMPACT")
         val accountId = message.body().getString("accountId")
-        val docxTemplate = message.body().getString("docxTemplate", "STANDARD")
         Single
             .just(message.body())
             .flatMap(::fetchCvData)
@@ -211,7 +211,7 @@ internal class CvGenerateVerticle : DebouncingVerticle(CV_GENERATE_ADDRESS) {
             .runOn(Schedulers.computation())
             .map { entry -> entry.key to xslTransform(xmlBytes, entry.value, locale) }
             .sequential()
-            .reduce(HashMap<String, ByteArray>()) { map, (docxEntryName, xsltBytes) ->
+            .reduce(HashMap<String, ByteArray>()) { map, [docxEntryName, xsltBytes] ->
                 map[docxEntryName] = xsltBytes
                 map
             }

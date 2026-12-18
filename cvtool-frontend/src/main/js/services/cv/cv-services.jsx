@@ -16,8 +16,8 @@ export const fetchCvReportAtRemote = (sendEventFunc) =>
   sendEventFunc("cv.report")
     .then(message => message.body);
 
-export const fetchDemoCvAtRemote = (accountId, locale, sendEventFunc) =>
-  sendEventFunc("cv.demo", { accountId, locale })
+export const fetchDemoCvAtRemote = (accountId, locale, docxTemplate, sendEventFunc) =>
+  sendEventFunc("cv.demo", { accountId, locale, docxTemplate })
     .then(message => message.body);
 
 const escapeJsonString = (text) =>

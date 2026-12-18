@@ -52,15 +52,16 @@ export const DocxTemplates = [
     key: "STANDARD",
     sortIndex: 0,
     text: {
-      nl_NL: "Standaard",
-      uk_UK: "Standard"
+      nl_NL: "Standaard formaat",
+      uk_UK: "Standard format"
     }
   },
   {
     key: "COMPACT",
     sortIndex: 1,
     text: {
-      nl_NL: "Compact"
+      nl_NL: "Compact formaat",
+      uk_UK: "Compact format"
     }
   }
 ];

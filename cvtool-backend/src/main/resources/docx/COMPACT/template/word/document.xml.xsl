@@ -1259,7 +1259,7 @@
                                         </w:rPr>
                                         <w:t>
                                             <xsl:call-template name="translate">
-                                                <xsl:with-param name="text" select="'Trainingen'"/>
+                                                <xsl:with-param name="text" select="'Training'"/>
                                             </xsl:call-template>
                                         </w:t>
                                     </w:r>

@@ -18,7 +18,8 @@ internal class CvDemoVerticle : DebouncingVerticle(CV_DEMO_ADDRESS) {
     /**
      * Expected message body:
      *   {
-     *      "locale": "nl_NL"
+     *      "locale": "nl_NL",
+     *      "docxTemplate": "COMPACT",
      *   }
      *
      * Response:
@@ -30,12 +31,17 @@ internal class CvDemoVerticle : DebouncingVerticle(CV_DEMO_ADDRESS) {
     override fun handleRequest(message: Message<JsonObject>) {
         Single
             .just(message.body())
-            .map { it.getString("locale", "nl_NL") }
-            .flatMap { locale ->
-                getDemoDocxBytes(locale)
+            .map {
+                Pair(
+                    it.getString("locale", "nl_NL"),
+                    it.getString("docxTemplate", "COMPACT")
+                )
+            }
+            .flatMap { [locale, docxTemplate] ->
+                getDemoDocxBytes(locale, docxTemplate)
                     .map { docxBytes ->
                         JsonObject()
-                            .put("fileName", composeFileName(locale))
+                            .put("fileName", composeFileName(locale, docxTemplate))
                             .put("docxB64", String(Base64.getEncoder().encode(docxBytes)))
                     }
             }
@@ -52,17 +58,18 @@ internal class CvDemoVerticle : DebouncingVerticle(CV_DEMO_ADDRESS) {
             )
     }
 
-    private fun getDemoDocxBytes(locale: String): Single<ByteArray> {
-        return Single
-            .just(locale)
-            .map { "/demo/${composeFileName(it)}" }
+    private fun getDemoDocxBytes(locale: String, docxTemplate: String): Single<ByteArray> =
+        Single
+            .just(locale to docxTemplate)
+            .map { [locale, docxTemplate] -> "/demo/${composeFileName(locale, docxTemplate)}" }
             .map { CvDemoVerticle::class.java.getResource(it)!!.readBytes() }
-    }
 
-    private fun composeFileName(locale: String) =
-        if (locale == "uk_UK") {
-            "CV_UK_EXAMPLE.docx"
+    private fun composeFileName(locale: String, docxTemplate: String): String {
+        val docxTemplateSuffix = if (docxTemplate == "STANDARD") "" else "_[$docxTemplate]"
+        return if (locale == "uk_UK") {
+            "CV_UK_EXAMPLE$docxTemplateSuffix.docx"
         } else {
-            "CV_${locale.substring(3)}_VOORBEELD.docx"
+            "CV_${locale.substring(3)}_VOORBEELD$docxTemplateSuffix.docx"
         }
+    }
 }

@@ -6,8 +6,7 @@ export const fetchCvByAccountId = createAction("FETCH_CV_BY_ACCOUNT_ID");
 export const fetchCvHistory = createAction("FETCH_CV_HISTORY");
 export const fetchCvReport = createAction("FETCH_CV_REPORT");
 export const searchCvData = createAction("SEARCH_CV_DATA");
-export const fetchDemoCv = createAction("FETCH_DEMO_CV",
-  (accountId, locale) => ({ payload: { accountId, locale } }));
+export const fetchDemoCv = createAction("FETCH_DEMO_CV");
 // Reducer actions:
 export const generateCv = createAction("GENERATE_CV",
   (accountId, locale, docxTemplate) => ({ payload: { accountId, locale, docxTemplate } }));

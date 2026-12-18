@@ -10,14 +10,13 @@ const Info = prps => {
 
   const selectors = useSelector(
     state => ({
-      locale: state.ui.userPrefs.locale,
       authInfo: state.auth.authInfo
     }),
     {equalityFn: shallowEqual}
   );
   const dispatch = useDispatch();
   const dispatches = React.useMemo(() => ({
-      onFetchDemoCv: (accountId, locale) => dispatch(cvActions.fetchDemoCv(accountId, locale))
+      onFetchDemoCv: (accountId) => dispatch(cvActions.fetchDemoCv(accountId))
     }),
     [dispatch]);
   const props = {...prps, ...selectors, ...dispatches};
@@ -63,7 +62,7 @@ const Info = prps => {
               <DefaultButton
                 text="Voorbeeld CV"
                 iconProps={{ iconName: "CloudDownload" }}
-                onClick={() => props.onFetchDemoCv(props.authInfo.accountId, props.locale)}
+                onClick={() => props.onFetchDemoCv(props.authInfo.accountId)}
                 styles={{ root: { padding: 0, width: 140 } }}
               />
             </TooltipHost>
@@ -80,7 +79,6 @@ const Info = prps => {
 };
 
 Info.propTypes = {
-  locale: PropTypes.string,
   authInfo: PropTypes.object,
   onFetchDemoCv: PropTypes.func
 };
