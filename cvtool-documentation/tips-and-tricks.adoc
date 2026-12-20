@@ -42,6 +42,13 @@ Make sure you keep a copy of the token available.
                 <sonar.host.url>http://localhost:9000/</sonar.host.url>
                 <sonar.token>[YOUR_SONARQUBE_LOCALHOST_ADMIN_TOKEN]</sonar.token>
             </properties>
+            <dependencies>
+                <dependency>
+                    <groupId>org.sonarsource.scanner.maven</groupId>
+                    <artifactId>sonar-maven-plugin</artifactId>
+                    <version>5.9.0.7382</version>
+                </dependency>
+            </dependencies>
         </profile>
     </profiles>
 </settings>
