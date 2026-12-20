@@ -15,8 +15,8 @@
     "@uifabric/react-hooks": "^7.16.4",
     "@vertx/eventbus-bridge-client.js": "^1.0.0-3-SNAPSHOT",
     "buffer": "^6.0.3",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-redux": "^9.3.1",
     "redux-observable": "^3.0.0-rc.2",
     "rxjs": "^7.8.2"
@@ -24,7 +24,6 @@
   "devDependencies": {
     "@babel/eslint-parser": "^8.1.8",
     "@babel/plugin-transform-react-constant-elements": "^8.1.5",
-    "@babel/plugin-transform-react-inline-elements": "^8.1.5",
     "@babel/preset-env": "^8.1.5",
     "@babel/preset-react": "^8.1.5",
     "@open-wc/eslint-config": "^13.1.0",
@@ -42,9 +41,10 @@
     "jest-environment-jsdom": "^30.5.2",
     "prop-types": "^15.8.1",
     "url-loader": "^4.1.1",
-    "webpack": "^5.113.0",
+    "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3",
-    "webpack-dev-server": "^6.4.1"
+    "webpack-dev-server": "^6.4.1",
+    "webpack-merge": "^6.0.1"
   },
   "overrides": {
     "rimraf": "^6.1.5"

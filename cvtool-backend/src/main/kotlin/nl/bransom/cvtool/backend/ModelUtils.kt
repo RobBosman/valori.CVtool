@@ -97,7 +97,7 @@ object ModelUtils {
      *     }
      */
     fun convertToLocalizedJson(json: JsonObject, locale: String) =
-        json.onEach { (entityName, instances) ->
+        json.onEach { [entityName, instances] ->
             val localizableFields = LOCALIZABLE_FIELDS_BY_ENTITY[entityName]
             if (localizableFields != null && instances is JsonObject) {
                 instances

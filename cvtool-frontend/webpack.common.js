@@ -60,11 +60,10 @@ export const composeCommonConfig = devOrProdMode => ({
                   [
                     "transform-react-remove-prop-types",
                     {
-                      removeImport: devOrProdMode === "development"
+                      removeImport: true
                     }
                   ],
-                  "@babel/plugin-transform-react-constant-elements",
-                  "@babel/plugin-transform-react-inline-elements"
+                  "@babel/plugin-transform-react-constant-elements"
                 ]
               }
             },
